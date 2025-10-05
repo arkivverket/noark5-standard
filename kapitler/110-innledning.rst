@@ -14,14 +14,14 @@ saksbehandling. [2]_
 
 Noark-godkjente system var med arkivforskriften fra 1998 pålagt brukt
 for elektronisk journalføring og arkivering av journalføringspliktige
-dokumenter. [3]_I 1999 la Noark-4 til rette for innføring av elektronisk
-saksbehandling og arkiv i forvaltningen. Standarden spesifiserte moduler
-for journal, elektronisk arkiv, prosesstyring, administrativ oppbygging,
-tilgangsstyring og brukeradministrasjon, samt utvalgsbehandling, e-post
-og digitale signaturer, i tillegg til et avleveringsformat for
-elektroniske arkiv. Med Noark 4 var det ikke lenger behov for å beholde
-papiroriginaler som var blitt skannet, eller skrive ut digitalt skapt
-dokumentasjon.
+dokumenter. [3]_ I 1999 la Noark-4 til rette for innføring av
+elektronisk saksbehandling og arkiv i forvaltningen. Standarden
+spesifiserte moduler for journal, elektronisk arkiv, prosesstyring,
+administrativ oppbygging, tilgangsstyring og brukeradministrasjon, samt
+utvalgsbehandling, e-post og digitale signaturer, i tillegg til et
+avleveringsformat for elektroniske arkiv. Med Noark 4 var det ikke
+lenger behov for å beholde papiroriginaler som var blitt skannet, eller
+skrive ut digitalt skapt dokumentasjon.
 
 Noark 5 overtok i 2008, som en generell standard for
 dokumentasjonsforvaltning og arkiv. Det viktigste grepet i denne

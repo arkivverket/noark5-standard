@@ -26,25 +26,21 @@ skal f.eks. avleveres som *"Inngående dokument"* og *"Utgående
 dokument"*, og ikke med kodene I og U.
 
 Forklaring på metadatatabellen i dette vedlegget:
--------------------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. list-table::
-   :widths: 10 62
-   :header-rows: 1
 
-   * - **Nr.**
+   * - Nr.
      - Henvisning til det entydige nummeret i metadatakatalogen (eget
        vedlegg)
-   * - **Navn**
+   * - Navn
      - Navn som skal brukes ved avlevering og ved eventuell annen
        eksport
-   * - **Forek.**
+   * - Forek.
 
-     - ..
-
-          Forekomst, dvs. hvor mange ganger metadataelementet kan
-          gjentas innenfor samme objekt. I tabellene nedenfor er det
-          oppgitt forekomst ved avlevering. Følgende koder brukes:
+     - Forekomst, dvs. hvor mange ganger metadataelementet kan gjentas
+       innenfor samme objekt. I tabellene nedenfor er det oppgitt
+       forekomst ved avlevering. Følgende koder brukes:
 
        **1** Skal forekomme én gang (obligatorisk)
 
@@ -56,21 +52,21 @@ Forklaring på metadatatabellen i dette vedlegget:
 
        **0-M** Kan forekomme mange ganger (betinget obligatorisk eller
        valgfritt)
-   * - **Avl.**
+   * - Avl.
      - Kode **A** angir at metadataelementet skal inngå i en avlevering
        dersom det inneholder en verdi. Blankt felt betyr at det ikke
        skal avleveres, men er likevel med fordi det kan være aktuelt å
        eksportere det i andre sammenhenger
-   * - **Datatype**
+   * - Datatype
 
      - I avleveringsuttrekk skilles det mellom følgende datatyper:
 
-       **Tekststreng Heltall**
-
-       **Dato**
-
-       **Dato og klokkeslett Vilkårlig struktur** når det er snakk om
-       virksomhetsspesifikke metadata.
+       - Tekststreng
+       - Heltall
+       - Dato
+       - Dato og klokkeslett
+       - **Vilkårlig struktur** når det er snakk om
+         virksomhetsspesifikke metadata.
 
        Dersom det dreier seg om en referanse til en ID, vil navnet på
        denne
@@ -92,7 +88,7 @@ en annen – vil det være aktuelt å sette krav både til flere datatyper
 (f.eks. ja/nei og desimaltall) og til maksimumslengde.
 
 A. Metadata som inngår i arkivstrukturen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------
 
 Metadataene nedenfor skal nøstes inn i hverandre i én samlet, hierarkisk
 struktur med navn **arkivstruktur.xml** i arkivpakken. Navnene i kursiv
@@ -101,7 +97,7 @@ som omslutter objektet. Noen av navnene vil være attributter til
 XML-elementer.
 
 Metadata for *arkiv*
---------------------
+~~~~~~~~~~~~~~~~~~~~
 
 Øverste nivå i strukturen.
 
@@ -109,13 +105,13 @@ Metadata for *arkiv*
 av *arkiv*.
 
 .. list-table::
-   :widths: 9 29 7 4 23
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -173,19 +169,19 @@ av *arkiv*.
      - Vilkårlig struktur
 
 Metadata for *arkivskaper*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *arkivskaper* grupperes inn i 1-M forekomster av
 *arkiv*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M006
      - arkivskaperID
      - 1
@@ -203,18 +199,18 @@ Metadata for *arkivskaper*
      - Tekststreng
 
 Metadata for *arkivdel*
------------------------
+~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *arkivdel* grupperes inn i 1 forekomst av *arkiv*.
 
 .. list-table::
-   :widths: 6 29 7 4 26
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -292,19 +288,19 @@ Metadata for *arkivdel*
      - Vilkårlig struktur
 
 Metadata for *klassifikasjonssystem*
-------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *klassifikasjonssystem* grupperes inn i 1-M
 forekomster av *arkivdel*.
 
 .. list-table::
-   :widths: 6 29 7 4 26
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -352,7 +348,7 @@ forekomster av *arkivdel*.
      - Vilkårlig struktur
 
 Metadata for *klasse*
----------------------
+~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *klasse* grupperes inn i 1 forekomst av
 *klassifikasjonssystem*.
@@ -361,13 +357,13 @@ Metadata for *klasse*
 forekomster av *klasse*.
 
 .. list-table::
-   :widths: 6 29 7 4 26
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -420,7 +416,7 @@ forekomster av *klasse*.
      - Vilkårlig struktur
 
 Metadata for *mappe*
---------------------
+~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *mappe* grupperes inn i 0-1 forekomster av *klasse*.
 
@@ -430,14 +426,13 @@ av *mappe*.
 0-M forekomster av *mappe* grupperes inn i 1 forekomst av *arkivdel*.
 
 .. list-table::
-   :widths: 7 32 8 5 20
    :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -515,18 +510,18 @@ av *mappe*.
      - Vilkårlig struktur
 
 Metadata for *saksmappe*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av: *mappe*
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M011
      - saksaar
      - 1
@@ -574,18 +569,18 @@ Spesialisering av: *mappe*
      - Tekststreng
 
 Metadata for *moetemappe*
--------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av: *mappe*
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M008
      - moetenummer
      - 1
@@ -618,19 +613,19 @@ Spesialisering av: *mappe*
      - mappe.systemID
 
 Metadata for *moetedeltaker*
-----------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *moetedeltaker* grupperes inn i 1-M forekomst av
 *moetemappe*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M372
      - moetedeltakerNavn
      - 1
@@ -643,7 +638,7 @@ Metadata for *moetedeltaker*
      - Tekststreng
 
 Metadata for *registrering*
----------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *registrering* grupperes inn i 1 forekomst av
 *mappe*.
@@ -655,13 +650,13 @@ Metadata for *registrering*
 *arkivdel*.
 
 .. list-table::
-   :widths: 7 33 8 5 19
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -744,19 +739,19 @@ Metadata for *registrering*
      - Vilkårlig struktur
 
 Metadata for *korrespondansepart*
----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *korrespondansepart* grupperes inn i 0-M forekomster
 av *registrering*.
 
 .. list-table::
-   :widths: 6 29 7 4 26
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M087
      - korrespondanseparttype
      - 1
@@ -829,18 +824,18 @@ av *registrering*.
      - Vilkårlig struktur
 
 Metadata for *journalpost*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av: *registrering*
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M013
      - journalaar
      - 1
@@ -935,7 +930,7 @@ Spesialisering av: *registrering*
 .. _section-7:
 
 Metadata for *avskrivning*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *avskrivning* grupperes inn i 1-M forekomster av
 *journalpost*.
@@ -943,13 +938,13 @@ Metadata for *avskrivning*
 Merk: Grupperes inn in den journalposten som avskrives.
 
 .. list-table::
-   :widths: 6 32 7 4 23
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M617
      - avskrivningsdato
      - 1
@@ -972,18 +967,18 @@ Merk: Grupperes inn in den journalposten som avskrives.
      - registrering. systemID
 
 Metadata for *arkivnotat*
--------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av: *registrering*
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M103
      - dokumentetsDato
      - 0-1
@@ -1036,7 +1031,7 @@ Spesialisering av: *registrering*
      - Tekststreng
 
 Metadata for *dokumentflyt*
----------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *dokumentflyt* grupperes inn i 1 forekomst av
 *journalpost*.
@@ -1045,13 +1040,13 @@ Metadata for *dokumentflyt*
 *arkivnotat*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M660
      - flytTil
      - 1
@@ -1084,18 +1079,18 @@ Metadata for *dokumentflyt*
      - Tekststreng
 
 Metadata for *moeteregistrering*
---------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av: *registrering*
 
 .. list-table::
-   :widths: 6 28 7 4 27
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M085
      - moeteregistreringstype
      - 1
@@ -1133,7 +1128,7 @@ Spesialisering av: *registrering*
      - registrering. system ID
 
 Metadata for *dokumentbeskrivelse*
-----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *dokumentbeskrivelse* grupperes inn i 1-M forekomster
 av *registrering*.
@@ -1143,13 +1138,13 @@ Merk: En *dokumentbeskrivelse* kan være knyttet til mer enn én enkelt
 i en journalpost og vedlegg i en annen.
 
 .. list-table::
-   :widths: 6 29 7 4 26
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -1232,7 +1227,7 @@ i en journalpost og vedlegg i en annen.
      - Vilkårlig struktur
 
 Metadata for *sletting*
------------------------
+~~~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *sletting* grupperes inn i 0-M forekomster av
 *dokumentbeskrivelse*.
@@ -1243,13 +1238,13 @@ er blitt slettet. Sletting av produksjonsformater skal ikke tas med i en
 avlevering.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M089
      - slettingstype
      - 1
@@ -1267,19 +1262,19 @@ avlevering.
      - Tekststreng
 
 Metadata for *dokumentobjekt*
------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *dokumentobjekt* grupperes inn i 1 forekomst av
 *dokumentbeskrivelse*.
 
 .. list-table::
-   :widths: 6 29 7 4 26
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -1347,19 +1342,19 @@ Metadata for *dokumentobjekt*
      - Vilkårlig struktur
 
 Metadata for *konvertering*
----------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *konvertering* grupperes inn i 1 forekomst av
 *dokumentobjekt*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M615
      - konvertertDato
      - 1
@@ -1412,10 +1407,10 @@ Metadata for *konvertering*
      - Tekststreng
 
 B. Metadata som kan grupperes inn i flere arkivenheter
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+------------------------------------------------------
 
 Metadata for *kryssreferanse*
------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *kryssreferanse* grupperes inn i 0-1 forekomster av
 *klasse*.
@@ -1438,13 +1433,13 @@ spesialiseringer av mapper. En kryssreferanse kan derfor gå fra en
 arkivenhetene det refereres **fra**.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M219
      - referanseTilKlasse
      - 0-1
@@ -1462,7 +1457,7 @@ arkivenhetene det refereres **fra**.
      - registrering.systemID
 
 Metadata for *merknad*
-----------------------
+~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *merknad* grupperes inn i 0-M forekomst av *mappe*.
 
@@ -1473,13 +1468,13 @@ Metadata for *merknad*
 *dokumentbeskrivelse*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M310
      - merknadstekst
      - 1
@@ -1502,7 +1497,7 @@ Metadata for *merknad*
      - Tekststreng
 
 Metadata for *part*
--------------------
+~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *part* grupperes inn i 0-M forekomster av *mappe*.
 
@@ -1513,13 +1508,13 @@ Metadata for *part*
 *dokumentbeskrivelse*.
 
 .. list-table::
-   :widths: 7 33 8 5 18
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M010
      - partID
      - 0-1
@@ -1587,7 +1582,7 @@ Metadata for *part*
      - Vilkårlig struktur
 
 Metadata for *kassasjon*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *kassasjon* grupperes inn i 0-M forekomster av
 *arkivdel*.
@@ -1613,13 +1608,13 @@ bevares, skal den ikke ha metadata om kassasjon, og ikke heller de
 underliggende arkivenhetene.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M450
      - kassasjonsvedtak
      - 1
@@ -1648,7 +1643,7 @@ og kassasjonsdato, ingen krav til hjemmel. Ved kassasjonsvedtak
 «Kasseres» skal alle felter ha verdi.
 
 Metadata for *utfoertKassasjon*
--------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *utfoertKassasjon* grupperes inn i 0-M forekomster av
 *arkivdel*.
@@ -1661,13 +1656,13 @@ Sletting som ikke er et resultat av kassasjon, skal registreres som
 *sletting* over.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M630
      - kassertDato
      - 1
@@ -1680,7 +1675,7 @@ Sletting som ikke er et resultat av kassasjon, skal registreres som
      - Tekststreng
 
 Metadata for *skjerming*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *skjerming* grupperes inn i 0-M forekomster av
 *arkivdel*.
@@ -1704,13 +1699,13 @@ Ved avlevering skal metadata om skjerming være gruppert inn i alle
 nivåer i arkivstrukturen hvor informasjonen skal være skjermet.
 
 .. list-table::
-   :widths: 7 24 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M500
      - tilgangsrestriksjon
      - 1
@@ -1743,7 +1738,7 @@ nivåer i arkivstrukturen hvor informasjonen skal være skjermet.
      - Dato
 
 Metadata for *gradering*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *gradering* grupperes inn i 0-M forekomster av
 *arkivdel*.
@@ -1764,13 +1759,13 @@ Ved avlevering skal metadata om gradering være gruppert inn i alle
 nivåer i arkivstrukturen hvor informasjonen er gradert.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M506
      - gradering
      - 1
@@ -1798,7 +1793,7 @@ nivåer i arkivstrukturen hvor informasjonen er gradert.
      - Tekststreng
 
 Metadata for *presedens*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *presedens* grupperes inn i 0-M forekomster av
 *saksmappe*.
@@ -1807,13 +1802,13 @@ Metadata for *presedens*
 *journalpost*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M111
      - presedensDato
      - 1
@@ -1876,7 +1871,7 @@ Metadata for *presedens*
      - Tekststreng
 
 Metadata for *elektroniskSignatur*
-----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *elektroniskSignatur* grupperes inn i 1 forekomst av
 *journalpost*.
@@ -1893,13 +1888,13 @@ hvilken av dokumentfilene som er signert. Elektronisk signatur knyttes
 til journalpost hvis en samlet forsendelse er påført en signatur.
 
 .. list-table::
-   :widths: 6 32 7 4 23
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M507
      - elektroniskSignaturSikkerhetsnivaa
      - 1
@@ -1922,7 +1917,7 @@ til journalpost hvis en samlet forsendelse er påført en signatur.
      - Tekststreng
 
 Metadata for *nasjonalIdentifikator*
-------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 0-M forekomster av *nasjonalIdentifikator* grupperes inn i 0-M
 forekomster av *mappe*.
@@ -1934,7 +1929,7 @@ forekomster av *registrering*.
 forekomster av *dokumentbeskrivelse*.
 
 Metadata for *matrikkelnummer*
-------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av nasjonalIdentifikator
 
@@ -1942,13 +1937,13 @@ Hvis kommune ikke er angitt, anses matrikkelnummeret å angi en eiendom i
 gjeldende kommune.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M030
      - kommunenummer
      - 1
@@ -1976,18 +1971,18 @@ gjeldende kommune.
      - Heltall
 
 Metadata for *byggident*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av nasjonalIdentifikator
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M035
      - bygningsnummer
      - 1
@@ -2002,7 +1997,7 @@ Spesialisering av nasjonalIdentifikator
 .. _section-8:
 
 Metadata for *planident*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av nasjonalIdentifikator
 
@@ -2011,13 +2006,13 @@ verdi (samlebetegnelse administrativEnhet i SOSI). Hvis ingen av disse
 er angitt anses planidenten å angi en plan i gjeldende kommune.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M038
      - landkode
      - 0-1
@@ -2040,18 +2035,18 @@ er angitt anses planidenten å angi en plan i gjeldende kommune.
      - Tekststreng
 
 Metadata for *posisjon*
------------------------
+~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av nasjonalIdentifikator
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M043
      - koordinatsystem
      - 1
@@ -2074,18 +2069,18 @@ Spesialisering av nasjonalIdentifikator
      - Tekststreng
 
 Metadata for *personidentifikator*
-----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av nasjonalIdentifikator
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M048
      - personID
      - 1
@@ -2093,18 +2088,18 @@ Spesialisering av nasjonalIdentifikator
      - Tekststreng
 
 Metadata for *enhetsidentifikator*
-----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Spesialisering av nasjonalIdentifikator
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M049
      - organisasjonsID
      - 1
@@ -2114,7 +2109,7 @@ Spesialisering av nasjonalIdentifikator
 .. _section-9:
 
 C. Metadata som avleveres som egne filer
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+----------------------------------------
 
 1. Metadata for *endringslogg*
 
@@ -2123,7 +2118,7 @@ Avleveres som en egen fil kalt **endringslogg.xml**
 Øverste nivå i strukturen.
 
 Metadata for *endring*
-----------------------
+~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *endring* grupperes inn i 1 forekomst av
 *endringslogg*.
@@ -2132,13 +2127,13 @@ Nærmere spesifikasjon av hvilke endringer som skal logges, følger som et
 eget vedlegg.
 
 .. list-table::
-   :widths: 6 19 7 5 35
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M680
      - referanseArkivenhet
      - 1
@@ -2177,19 +2172,19 @@ Avleveres som en egen fil kalt **loependeJournal.xml**.
 Øverste nivå i strukturen.
 
 Metadata for *journalhode*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1 forekomst av *journalhode* grupperes inn i 1 forekomst av
 *loependeJournal*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M112
      - journalStartDato
      - 1
@@ -2214,19 +2209,19 @@ Metadata for *journalhode*
 .. _metadata-for-arkivskaper-1:
 
 Metadata for *arkivskaper*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *arkivskaper* grupperes inn i 1 forekomster av
 *journalhode*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M006
      - arkivskaperID
      - 1
@@ -2244,7 +2239,7 @@ Metadata for *arkivskaper*
      - Tekststreng
 
 Metadata for *journalregistrering*
-----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *journalregistrering* grupperes inn i 1 forekomst av
 *loependeJournal*.
@@ -2252,19 +2247,19 @@ Metadata for *journalregistrering*
 .. _metadata-for-klasse-1:
 
 Metadata for *klasse*
----------------------
+~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *klasse* grupperes inn i 1 forekomst av
 *journalregistrering*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M002
      - klasseID
      - 1
@@ -2284,19 +2279,19 @@ Metadata for *klasse*
 .. _metadata-for-saksmappe-1:
 
 Metadata for *saksmappe*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 1 forekomst av *saksmappe* grupperes inn i 1 forekomst av
 *journalregistrering*.
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M011
      - saksaar
      - 1
@@ -2326,19 +2321,19 @@ Metadata for *saksmappe*
 .. _metadata-for-journalpost-1:
 
 Metadata for *journalpost*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1 forekomst av *journalpost* grupperes inn i 1 forekomst av
 *journalregistrering*.
 
 .. list-table::
-   :widths: 6 30 7 4 25
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -2418,19 +2413,19 @@ Metadata for *journalpost*
 .. _metadata-for-korrespondansepart-1:
 
 Metadata for *korrespondansepart*
----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *korrespondansepart* grupperes inn i 1 forekomst av
 *registrering*.
 
 .. list-table::
-   :widths: 6 26 7 6 27
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M087
      - korrespondanseparttype
      - 1
@@ -2456,19 +2451,19 @@ Avleveres som en egen fil kalt **offentligJournal.xml**.
 .. _metadata-for-journalhode-1:
 
 Metadata for *journalhode*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1 forekomst av *journalhode* grupperes inn i 1 forekomst av
 *offentligJournal*.
 
 .. list-table::
-   :widths: 6 28 6 4 27
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M112
      - journalStartDato
      - 1
@@ -2493,19 +2488,19 @@ Metadata for *journalhode*
 .. _metadata-for-arkivskaper-2:
 
 Metadata for *arkivskaper*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *arkivskaper* grupperes inn i 1 forekomster av
 *journalhode*.
 
 .. list-table::
-   :widths: 6 28 6 3 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M006
      - arkivskaperID
      - 1
@@ -2525,7 +2520,7 @@ Metadata for *arkivskaper*
 .. _metadata-for-journalregistrering-1:
 
 Metadata for *journalregistrering*
-----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *journalregistrering* grupperes inn i 1 forekomst av
 *offentligJournal*.
@@ -2533,19 +2528,19 @@ Metadata for *journalregistrering*
 .. _metadata-for-klasse-2:
 
 Metadata for *klasse*
----------------------
+~~~~~~~~~~~~~~~~~~~~~
 
 0-1 forekomster av *klasse* grupperes inn i 1 forekomst av
 *journalregistrering*.
 
 .. list-table::
-   :widths: 6 28 4 6 27
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M002
      - klasseID
      - 1
@@ -2560,19 +2555,19 @@ Metadata for *klasse*
 .. _metadata-for-saksmappe-2:
 
 Metadata for *saksmappe*
-------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 1 forekomst av *saksmappe* grupperes inn i 1 forekomst av
 *journalregistrering*.
 
 .. list-table::
-   :widths: 6 29 4 4 29
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M011
      - saksaar
      - 1
@@ -2592,19 +2587,19 @@ Metadata for *saksmappe*
 .. _metadata-for-journalpost-2:
 
 Metadata for *journalpost*
---------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1 forekomst av *journalpost* grupperes inn i 1 forekomst av
 *journalregistrering*.
 
 .. list-table::
-   :widths: 6 29 4 4 29
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M001
      - systemID
      - 1
@@ -2679,19 +2674,19 @@ Metadata for *journalpost*
 .. _metadata-for-korrespondansepart-2:
 
 Metadata for *korrespondansepart*
----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 1-M forekomster av *korrespondansepart* grupperes inn i 1 forekomst av
 *registrering*.
 
 .. list-table::
-   :widths: 6 29 4 4 29
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M087
      - korrespondanseparttype
      - 1
@@ -2704,7 +2699,7 @@ Metadata for *korrespondansepart*
      - Tekststreng
 
 D. Metadata som ikke inngår i arkivstrukturen
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+---------------------------------------------
 
 Disse metadataene inngår ikke i arkivstrukturen, og skal ikke avleveres.
 Metadataene er tatt med fordi det kan være aktuelt å migrere disse
@@ -2713,16 +2708,16 @@ forskjellige tjenestegrensesnitt mot Noark 5 kjerne (f.eks. fremtidige
 Noark 5 webservices).
 
 Metadata for *brukeradministrasjon*
------------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. list-table::
-   :widths: 7 23 8 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M580
      - brukerNavn
      - 1
@@ -2755,20 +2750,20 @@ Metadata for *brukeradministrasjon*
      - Tekststreng
 
 Metadata for *administrativEnhet*
----------------------------------
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Metadata for administrasjonsstruktur skal ikke avleveres, men skal kunne
 migreres mellom systemer. Slik migrering kan omfatte flere metadata enn
 det som er listet opp her.
 
 .. list-table::
-   :widths: 7 24 7 5 28
+   :header-rows: 1
 
-   * - **Nr.**
-     - **Navn**
-     - **Forek.**
-     - **Avl.**
-     - **Datatype**
+   * - Nr.
+     - Navn
+     - Forek.
+     - Avl.
+     - Datatype
    * - M583
      - administrativEnhetNavn
      - 1

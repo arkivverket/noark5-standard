@@ -118,36 +118,25 @@ Identifikasjon
 --------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M001**
-     - **Navn**
-     - **systemID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M001
+   * - Navn
+     - systemID
+   * - Definisjon
      - Globalt unik identifikasjon av arkivenheten (UID).
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *arkiv, arkivdel, klassifikasjonssystem, klasse, mappe,
        registrering, dokumentbeskrivelse, dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet når arkivenheten opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Alle referanser fra en arkivenhet til en annen skal peke til
        arkivenhetens systemidentifikasjon. Dette gjelder også referanser
        fra en arkivdel til en annen, f.eks. mellom to arkivperioder som
@@ -158,76 +147,54 @@ Identifikasjon
        ulike filene i arkivuttrekket.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M002**
-     - **Navn**
-     - **klasseID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M002
+   * - Navn
+     - klasseID
+   * - Definisjon
      - Entydig identifikasjon av klassen innenfor
        klassifikasjonssystemet.
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *klasse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Alle klasser i et klassifikasjonssystem opprettes vanligvis når
        et arkivsystem tas i bruk. Men enkelte løsninger kan tillate at
        det opprettes nye klasser ved behov (mest aktuelt ved
        objektbasert klassifikasjon).
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Ulike klassifikasjonssystemer innenfor samme informasjonssystem
        kan inneholde en eller flere av de samme identifikasjonene.
        Identifikasjonen kan være rent numerisk, men kan også være
        alfanumerisk og ha et logisk meningsinnhold.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M003**
-     - **Navn**
-     - **mappeID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M003
+   * - Navn
+     - mappeID
+   * - Definisjon
      - Entydig identifikasjon av mappen innenfor det arkivet mappen
        tilhører.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet etter interne regler
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja, til registrering, og aggregeres i *M004* *registreringsID* i
        kombinasjon med *M015 journalpostnummer*
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Ulike arkiver innenfor samme arkivsystem, kan inneholde en eller
        flere av de samme identifikasjonene. En mappeidentifikasjon kan
        være rent numerisk, men kan også ha en logisk oppbygning.
@@ -238,37 +205,26 @@ Identifikasjon
        sakssekvensnummer.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M004**
-     - **Navn**
-     - **registreringsID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M004
+   * - Navn
+     - registreringsID
+   * - Definisjon
      - Entydig identifikasjon av registreringen innenfor arkivet.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *Registrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet etter interne regler
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Kan arve *M003 mappeID* fra mappe og kombinere det med *M015
        journalpostnummer*
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal normalt ikke kunne endres. Ved flytting til en annen mappe,
        kan endring av *registreringsID* forekomme.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Ulike arkiv innenfor samme system kan inneholde samme
        identifikasjon. Identifikasjonen kan være rent numerisk, men den
        kan også ha en logisk oppbygging.
@@ -280,303 +236,204 @@ Identifikasjon
        dokumentnummer.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M005**
-     - **Navn**
-     - **versjonsnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M005
+   * - Navn
+     - versjonsnummer
+   * - Definisjon
      - Identifikasjon av versjoner innenfor ett og samme dokument.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når en ny versjon arkiveres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke endres. Den eldste versjonen skal ha det laveste
        nummeret. Dersom arkiverte versjoner er slettet (gjelder ikke
        siste versjon), vil dette skape "huller" i nummerrekkefølgen.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Versjonsnummer gjelder bare arkiverte versjoner.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M006**
-     - **Navn**
-     - **arkivskaperID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M006
+   * - Navn
+     - arkivskaperID
+   * - Definisjon
      - Unik ID for arkivskaperen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved opprettelsen av arkivet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kan være organisasjonsnummer (Brønnøysundregistrene) eller annen
        identifikasjon avtalt med arkivdepotet
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M007**
-     - **Navn**
-     - **dokumentnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M007
+   * - Navn
+     - dokumentnummer
+   * - Definisjon
      - Identifikasjon av dokumentene innenfor en registrering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal bare kunne endres etter spesielle regler hvis registreringen
        endrer tilknytning til mappe.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Dokumentnummeret avgjør i hvilken rekkefølge dokumentene vises i
        brukergrensesnittet. Normalt skal hoveddokument vises før
        vedleggene.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M008**
-     - **Navn**
-     - **moetenummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M008
+   * - Navn
+     - moetenummer
+   * - Definisjon
      - Identifikasjon av møter som et utvalg har avholdt, viser
        rekkefølgene på møtene
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moetemappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet, eventuelt også manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M010**
-     - **Navn**
-     - **partID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M010
+   * - Navn
+     - partID
+   * - Definisjon
      - Unik ID for en part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt når part opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kan være fødselsnummer eller annen personidentifikasjon,
        alternativt foretaksnummer eller tilsvarende for virksomheter.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M011**
-     - **Navn**
-     - **saksaar**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M011
+   * - Navn
+     - saksaar
+   * - Definisjon
      - Inngår i M\ *003 mappeID*. Viser året saksmappen ble opprettet i
        Noark-systemet.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når saksmappen opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Kopieres fra M\ *003 mappeID*
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Se kommentar under *M012 sakssekvensnummer*
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M012**
-     - **Navn**
-     - **sakssekvensnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M012
+   * - Navn
+     - sakssekvensnummer
+   * - Definisjon
      - Inngår i M\ *003 mappeID*. Viser rekkefølgen når saksmappen ble
        opprettet innenfor året.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når saksmappen opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Kopieres fra M\ *003 mappeID*
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kombinasjonen saksår og sakssekvensnummer er ikke obligatorisk,
        men anbefales brukt i sakarkiver.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M013**
-     - **Navn**
-     - **journalaar**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M013
+   * - Navn
+     - journalaar
+   * - Definisjon
      - Viser året journalposten ble opprettet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når journalposten opprettes
-   * - **Arv**
+   * - Arv
      - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kombineres med *M014 journalsekvensnummer*, se kommentar under
        denne
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M014**
-     - **Navn**
-     - **journalsekvensnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M014
+   * - Navn
+     - journalsekvensnummer
+   * - Definisjon
      - Viser rekkefølgen når journalposten ble opprettet under året
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når journalposten opprettes
-   * - **Arv**
+   * - Arv
      - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kombineres med *M013 journalaar.*
 
        Kombinasjonen journalår og sekvensnummer er ikke obligatorisk,
@@ -587,37 +444,26 @@ Identifikasjon
        *opprettetDato*).
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M015**
-     - **Navn**
-     - **journalpostnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M015
+   * - Navn
+     - journalpostnummer
+   * - Definisjon
      - Viser rekkefølgen på journalpostene innenfor saksmappen,.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når journalposten opprettes
-   * - **Arv**
+   * - Arv
      - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal normalt ikke endres, men ved flytting til en annen saksmappe
        kan journalposten få et nytt nummer (fordi det inngår i en annen
        nummerrekkefølge i denne mappen).
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Er ikke obligatorisk, men anbefales brukt i sakarkiver.
        Kombineres med *M003 mappeID*, og inngår i *M004
        registreringsID*. Dersom journalpostnummer ikke brukes, må andre
@@ -628,170 +474,114 @@ Kjernemetadata (jf. Dublin Core)
 --------------------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M020**
-     - **Navn**
-     - **tittel**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M020
+   * - Navn
+     - tittel
+   * - Definisjon
      - Tittel eller navn på arkivenheten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, klassifikasjonssystem, klasse, mappe,
        registrering, dokumentbeskrivelse* (ikke dokumentobjekt),
        forekommer også i *presedens*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Kan registreres manuelt eller hentes automatisk fra relevante
        kilder.
-   * - **Arv**
+   * - Arv
      - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal normalt ikke kunne endres etter at enheten er lukket, eller
        dokumentene arkivert
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M021**
-     - **Navn**
-     - **beskrivelse**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M021
+   * - Navn
+     - beskrivelse
+   * - Definisjon
      - Tekstlig beskrivelse av arkivenheten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, klassifikasjonssystem, klasse, mappe,
        registrering, dokumentbeskrivelse* (ikke dokumentobjekt),
        forekommer også i *arkivskaper* og *presedens*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
+   * - Kommentarer
      - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
-     - 
-   * - **Nr**
-     - **M022**
-     - **Navn**
-     - **noekkelord**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M022
+   * - Navn
+     - noekkelord
+   * - Definisjon
      - Nøkkelord eller stikkord som beskriver innholdet i enheten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *klasse*, *mappe*, *registrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres vanligvis ved oppslag fra liste (f.eks. en tesaurus).
        Kan også registreres automatisk på grunnlag av dokumentinnhold
        eller integrering med fagsystem.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Nøkkelord kan brukes for å forbedre mulighetene for søking og
        gjenfinning. Nøkkelord skal ikke erstatte klassifikasjon.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M023**
-     - **Navn**
-     - **arkivskaperNavn**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M023
+   * - Navn
+     - arkivskaperNavn
+   * - Definisjon
      - Navn på organisasjonen som har skapt arkivet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved opprettelsen av arkivet.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M024**
-     - **Navn**
-     - **forfatter**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M024
+   * - Navn
+     - forfatter
+   * - Definisjon
      - Navn på person (eller eventuelt organisasjon) som har forfattet
        eller skapt dokumentet.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *registrering*, *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet, automatisk fra innholdet i
        dokumentet eller manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Sakarkiver har tradisjonelt ikke noen forfatter på journalposten,
        men kan eventuelt ha det på dokumentbeskrivelsen. I en
        journalpost vil derfor forfatter vanligvis være forstått som
@@ -800,35 +590,23 @@ Kjernemetadata (jf. Dublin Core)
        dokumenter). Fagsystemer uten korrespondansedokumenter bør normal
        ha en forfatter. Her kan personnavn eventuelt erstattes med en
        kilde (f.eks. et system).
-   * - **Nr**
-     - **M025**
-     - **Navn**
-     - **offentligTittel**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M025
+   * - Navn
+     - offentligTittel
+   * - Definisjon
      - Offentlig tittel på arkivenheten, ord som skal skjermes er
        fjernet fra innholdet i tittelen (erstattet med \*****\*)
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe*, *registrering*
-   * - **Kilde**
+   * - Kilde
      - 
+   * - Arv
      - 
-     - 
-   * - **Arv**
-     - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatorisk i arkivuttrekk dersom tittelen inneholder ord som
        skal skjermes, jf. *M502 skjermingMetadata.*
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - I løpende og offentlig journaler skal offentligTittel være med
        dersom ord i tittelfeltet skal skjermes.
 
@@ -836,470 +614,316 @@ Nasjonale identifikatorer
 --------------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M030**
-     - **Navn**
-     - **kommunenummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M030
+   * - Navn
+     - kommunenummer
+   * - Definisjon
      - Firesifret kode som entydig identifiserer en kommune
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *matrikkelnummer, planident*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - De to første sifrene identifiserer fylke og de to siste
        identifiserer kommunen innefor fylket. Tildeles av SSB.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M031**
-     - **Navn**
-     - **gaardsnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M031
+   * - Navn
+     - gaardsnummer
+   * - Definisjon
      - Nummerering av gårdsenhet i matrikkelen, nummeret er unikt
        innenfor kommunen
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *matrikkelnummer*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - SOSI-format-navn/datatype/lengde: GNR/H/5
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M032**
-     - **Navn**
-     - **bruksnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M032
+   * - Navn
+     - bruksnummer
+   * - Definisjon
      - Fortløpende nummerering av bruk under gårdsnummer
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *matrikkelnummer*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - SOSI-format-navn/datatype/lengde: BNR/H/4
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M033**
-     - **Navn**
-     - **festenummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M033
+   * - Navn
+     - festenummer
+   * - Definisjon
      - Fortløpende nummerering av fester under gårdsnummer/bruksnummer
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *matrikkelnummer*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Underoppdeling under bruksnummer, angir enheter som kan omsettes
        og pantsettes. Del av matrikkelnummeret som identifiserer
        festegrunn (tomt). Tas i bruk når et bruksnummer skal deles opp i
        flere grunneiendommer. SOSI-format-navn/datatype/lengde: FNR/H/4
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M034**
-     - **Navn**
-     - **seksjonsnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M034
+   * - Navn
+     - seksjonsnummer
+   * - Definisjon
      - Fortløpende nummerering av seksjoner under
        gårdsnummer/bruksnummer og eventuelt festenummer
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *matrikkelnummer*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Underoppdeling under bruksnummer, angir enheter som kan omsettes
        og selges. Typisk i leilighetsbygg i flere etasjer,
        forretningsgårder eller en blanding av forretninger og
        leiligheter. SOSI-format-navn/datatype/lengde: SNR/H/3.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M035**
-     - **Navn**
-     - **bygningsnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M035
+   * - Navn
+     - bygningsnummer
+   * - Definisjon
      - Entydig identifikasjon av bygning i matrikkelen
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *Byggident*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Bygningsnumrene er unike på landsbasis, og tildeles automatisk.
        SOSI-format-navn/datatype/lengde: BYGGNR/H/9
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M036**
-     - **Navn**
-     - **endringsloepenummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M036
+   * - Navn
+     - endringsloepenummer
+   * - Definisjon
      - Entydig identifikasjon av endring av bygning i matrikkelen
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *byggident*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Løpende nummerering av bygningsendringer til en bygning.
        SOSI-format-navn/datatype/lengde: BYGN_ENDR_LØPENR/H/2 Denne kan
        utelates når det kun er bygningen som skal identifiseres.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M037**
-     - **Navn**
-     - **fylkesnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M037
+   * - Navn
+     - fylkesnummer
+   * - Definisjon
      - Tosifret kode som entydig identifiserer et fylke
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *planident*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Fylkesnummer blir fastsatt av Kommunal- og
        moderniseringsdepartementet, og brukes i offentlige registre og
        statistikk.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M038**
-     - **Navn**
-     - **landkode**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M038
+   * - Navn
+     - landkode
+   * - Definisjon
      - Entydig identifikasjon av et land
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *part, korrespondansepart, planident*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - To-bokstavs kode i hht. ISO 3166
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M039**
-     - **Navn**
-     - **planidentifikasjon**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M039
+   * - Navn
+     - planidentifikasjon
+   * - Definisjon
      - Entydig identifikasjon for en plan innen en kommune eller et
        fylke
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *planident*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Jamfør krav i plan- og bygningsloven, mv. om at kommuner og
        fylkeskommuner skal utarbeide planer.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M040**
-     - **Navn**
-     - **x**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M040
+   * - Navn
+     - x
+   * - Definisjon
      - Østlig koordinat for et geografisk punkt
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *posisjon*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Østlig UTM-koordinat for et punkt, definisjonen er avhengig av
        valgt koordinatsystem.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M041**
-     - **Navn**
-     - **y**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M041
+   * - Navn
+     - y
+   * - Definisjon
      - Nordlig koordinat for et geografisk punkt
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *posisjon*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Nordlig UTM-koordinat for et punkt, definisjonen er avhengig av
        valgt koordinatsystem.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M042**
-     - **Navn**
-     - **z**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M042
+   * - Navn
+     - z
+   * - Definisjon
      - Høyden til et geografisk punkt
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *posisjon*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Høyde avhenger av koordinatsystemet (f.eks. høyde over havet
        eller høyde vs. overflaten).
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M043**
-     - **Navn**
-     - **referansekoordinatsystem**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M043
+   * - Navn
+     - referansekoordinatsystem
+   * - Definisjon
      - Geografiske koordinaters referansesystem
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *posisjon*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Ved bruk av geografiske koordinater skal det oppgis en
        identifikator som viser hvilket referansekoordinatsystem
        koordinatene tilhører. Denne identifikatoren skal normalt være i
@@ -1324,35 +948,24 @@ Nasjonale identifikatorer
        GeoNorge: https://register.geonorge.no/epsg-koder
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M048**
-     - **Navn**
-     - **personID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M048
+   * - Navn
+     - personID
+   * - Definisjon
      - Entydig identifikasjon av en person
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *part, korrespondansepart*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - For norske personer eller utenlandske personer med midlertidig
        opphold i Norge, fødselsnummer eller d-nummer fra
        Folkeregisteret. For utenlandske personer, to-bokstavers landkode
@@ -1360,35 +973,24 @@ Nasjonale identifikatorer
        person-identifikator.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M049**
-     - **Navn**
-     - **organisasjonsID**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M049
+   * - Navn
+     - organisasjonsID
+   * - Definisjon
      - Entydig identifikasjon av en organisasjon
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - *part, korrespondansepart*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - For norske organisasjoner, organisasjonsnummer fra
        Enhetsregisteret. For utenlandske organisasjoner, firesifret
        landkode i hht. ISO 6523 etterfulgt av kolon etterfulgt av
@@ -1398,31 +1000,22 @@ Status
 ------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M050**
-     - **Navn**
-     - **arkivstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M050
+   * - Navn
+     - arkivstatus
+   * - Definisjon
      - Status til arkivet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres når arkivet opprettes eller ved skifte av status.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Opprettet"
@@ -1430,38 +1023,27 @@ Status
        - "Avsluttet"
 
        Skifte av status kan bare utføres av autoriserte personer.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M051**
-     - **Navn**
-     - **arkivdelstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M051
+   * - Navn
+     - arkivdelstatus
+   * - Definisjon
      - Status til den arkivperioden som arkivdelen omfatter
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt når arkivdelen opprettes eller ved skifte av
        status.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Aktiv periode"
@@ -1471,39 +1053,28 @@ Status
        - "Avsluttet periode"
 
        Skifte av status kan bare utføres av autoriserte personer.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Arkivdeler som avleveres skal ha status "Avsluttet periode"
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M052**
-     - **Navn**
-     - **saksstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M052
+   * - Navn
+     - saksstatus
+   * - Definisjon
      - Status til saksmappen, dvs. hvor langt saksbehandlingen har
        kommet.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk gjennom forskjellig
        saksbehandlings­funksjonalitet, eller overstyres manuelt.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Under behandling"
@@ -1514,39 +1085,28 @@ Status
 
        Arkivskaper bør i tillegg kunne definere og opprette egne
        statusverdier, som må beskrives/forklares ved uttrekk.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M053**
-     - **Navn**
-     - **journalstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M053
+   * - Navn
+     - journalstatus
+   * - Definisjon
      - Status til journalposten, dvs. om dokumentet er registrert, under
        behandling eller endelig arkivert.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk gjennom forskjellig
        saksbehandlings­funksjonalitet, eller overstyres manuelt.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Journalført"
@@ -1559,77 +1119,55 @@ Status
 
        Arkivskaper bør i tillegg kunne definere og opprette egne
        statusverdier, som må beskrives/forklares ved uttrekk.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Journalposter som avleveres skal ha en status. Statuser på
        journalposter skal være autentiske fra danningen, og ikke endres
        i forbindelse med uttrekk.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M054**
-     - **Navn**
-     - **dokumentstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M054
+   * - Navn
+     - dokumentstatus
+   * - Definisjon
      - Status til dokumentet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Kan endres automatisk ved endring i saksstatus eller
        journalstatus.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Dokumentet er under redigering"
 
        - "Dokumentet er ferdigstilt"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Dokumentbeskrivelser som avlevers skal ha status "Dokumentet er
        ferdigstilt".
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M055**
-     - **Navn**
-     - **moeteregistreringsstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M055
+   * - Navn
+     - moeteregistreringsstatus
+   * - Definisjon
      - Status til møteregistreringen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moeteregistrering*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Valgfrie verdier, eksempler:
 
        - "Ferdig behandlet av utvalget"
@@ -1637,76 +1175,54 @@ Status
        - "Utsatt til nytt møte i samme utvalg"
 
        - "Sendt tilbake til foregående utvalg"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M056**
-     - **Navn**
-     - **presedensstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M056
+   * - Navn
+     - presedensstatus
+   * - Definisjon
      - Informasjon om presedensen er gjeldende eller foreldet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe* eller *journalpost*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Gjeldende"
 
        - "Foreldet"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 Typer
 -----
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M082**
-     - **Navn**
-     - **journalposttype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M082
+   * - Navn
+     - journalposttype
+   * - Definisjon
      - Navn på type journalpost
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet eller manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Inngående dokument"
@@ -1718,37 +1234,26 @@ Typer
        - "Organinternt dokument uten oppfølging"
 
        - "Saksframlegg"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M083**
-     - **Navn**
-     - **dokumenttype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M083
+   * - Navn
+     - dokumenttype
+   * - Definisjon
      - Beskrivelse av type dokument
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet eller manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske typer. Aktuelle verdier for å beskrive
        dokumentet kan f.eks. være:
 
@@ -1759,33 +1264,21 @@ Typer
        - "Faktura"
 
        - "Ordrebekreftelser"
-   * - **Kommentarer**
+   * - Kommentarer
      - 
-     - 
-     - 
-   * - **Nr**
-     - **M084**
-     - **Navn**
-     - **merknadstype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M084
+   * - Navn
+     - merknadstype
+   * - Definisjon
      - Beskrivelse av type merknad
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering* og *dokumentbeskrivelse*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være:
 
        - "Merknad fra saksbehandler"
@@ -1793,37 +1286,26 @@ Typer
        - "Merknad fra leder"
 
        - "Merknad fra arkivansvarlig"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M085**
-     - **Navn**
-     - **moeteregistreringstype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M085
+   * - Navn
+     - moeteregistreringstype
+   * - Definisjon
      - Navn på type møteregistrering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moeteregistrering*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være:
 
        - "Møteinnkallelse"
@@ -1833,37 +1315,26 @@ Typer
        - "Saksframlegg"
 
        - "Vedlegg til møtesak"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M086**
-     - **Navn**
-     - **klassifikasjonstype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M086
+   * - Navn
+     - klassifikasjonstype
+   * - Definisjon
      - Type klassifikasjonssystem
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *klassifikasjonssystem*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved opprettelse av *klassifikasjonssystem*
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være:
 
        - "Funksjonsbasert, hierarkisk"
@@ -1886,38 +1357,27 @@ Typer
        matrikkel tatt inn som egne metadata, noe som gjør det mindre
        aktuelt å bruke disse som klassifikasjon, selv om det fortsatt er
        mulig.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M087**
-     - **Navn**
-     - **korrespondanseparttype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M087
+   * - Navn
+     - korrespondanseparttype
+   * - Definisjon
      - Type korrespondansepart
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *registrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk knyttet til funksjonalitet i forbindelse
        med opprettelse av journalpost, kan også registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Avsender"
@@ -1931,39 +1391,28 @@ Typer
        - "Intern avsender"
 
        - "Intern mottaker"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Korrespondansetype forekommer én gang innenfor objektet
        korrespondansepart, men denne kan forekomme flere ganger innenfor
        en journalpost.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M088**
-     - **Navn**
-     - **moetesakstype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M088
+   * - Navn
+     - moetesakstype
+   * - Definisjon
      - Navn på type møtesak
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moeteregistrering*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Foreslåtte verdier:
 
        - "Politisk sak"
@@ -1973,37 +1422,26 @@ Typer
        - "Referatsak"
 
        - "Interpellasjon"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M089**
-     - **Navn**
-     - **slettingstype**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M089
+   * - Navn
+     - slettingstype
+   * - Definisjon
      - Beskrivelse av hvilket objekt som er slettet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Sletting av produksjonsformat"
@@ -2011,9 +1449,7 @@ Typer
        - "Sletting av tidligere versjon"
 
        - "Sletting av variant med sladdet informasjon"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Siste versjon av et dokument skal vanligvis ikke kunne slettes.
        Sletting av innholdet i en arkivdel skal bare kunne utføres av
        autorisert personale.
@@ -2022,640 +1458,431 @@ Datoer
 ------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M100**
-     - **Navn**
-     - **saksdato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M100
+   * - Navn
+     - saksdato
+   * - Definisjon
      - Datoen saken er opprettet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Settes automatisk til samme dato som *M600 opprettetDato*
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal kunne endres inntil saksmappen avsluttes
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M101**
-     - **Navn**
-     - **Journaldato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M101
+   * - Navn
+     - Journaldato
+   * - Definisjon
      - Datoen journalposten er journalført
-   * - **preseArkivenhet**
-     - 
-     - 
+   * - preseArkivenhet
      - *Journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Settes automatisk når journalstatus settes til journalført.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal kunne endres inntil arkivering
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M102**
-     - **Navn**
-     - **Moetedato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M102
+   * - Navn
+     - Moetedato
+   * - Definisjon
      - Datoen når et utvalgsmøte blir avholdt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *Moetemappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres ved opprettelsen av en møtemappe.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal kunne endres inntil mappen avsluttes.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M103**
-     - **Navn**
-     - **dokumentetsDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M103
+   * - Navn
+     - dokumentetsDato
+   * - Definisjon
      - Dato som er påført selve dokumentet.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Datoen hentes automatisk fra dokumentet, eller registreres
        manuelt.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal kunne endres inntil arkivering
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kan brukes både for inngående, utgående og organinterne
        dokumenter.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M104**
-     - **Navn**
-     - **mottattDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M104
+   * - Navn
+     - mottattDato
+   * - Definisjon
      - Dato et eksternt dokument ble mottatt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk av systemet ved elektronisk
        kommunikasjon
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Bør ikke kunne endres ved automatisk registrering, dato for
        mottak av manuelt registrerte dokumenter skal kunne endres inntil
        arkivering
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Merk at mottattDato ikke behøver å være identisk med *M600
        opprettetDato*
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M105**
-     - **Navn**
-     - **sendtDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M105
+   * - Navn
+     - sendtDato
+   * - Definisjon
      - Dato et internt produsert dokument ble sendt/ekspedert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk av systemet ved elektronisk
        kommunikasjon
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres ved automatisk registrering, dato for
        forsendelse av manuelt registrerte dokumenter skal kunne endres
        inntil arkivering
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M106**
-     - **Navn**
-     - **utlaantDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M106
+   * - Navn
+     - utlaantDato
+   * - Definisjon
      - Dato når en fysisk saksmappe eller journalpost ble utlånt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe, journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved utlån
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Utlån skal også kunne registreres etter at en saksmappe er
        avsluttet, eller etter at dokumentene i en journalpost ble
        arkivert.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Det er ikke spesifisert noen dato for tilbakelevering.
        Tilbakelevering kan markeres ved at *M106* *utlaantDato* slettes.
        Det er ingen krav om obligatorisk logging av utlån av fysiske
        dokumenter.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M107**
-     - **Navn**
-     - **arkivperiodeStartDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M107
+   * - Navn
+     - arkivperiodeStartDato
+   * - Definisjon
      - Dato for starten av en arkivperiode
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Settes automatisk til samme dato som *M600 opprettetDato*
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal kunne endres manuelt
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Det kan tenkes tilfeller hvor startdatoen ikke er identisk med
        datoen arkivdelen ble opprettet
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M108**
-     - **Navn**
-     - **arkivperiodeSluttDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M108
+   * - Navn
+     - arkivperiodeSluttDato
+   * - Definisjon
      - Dato for slutten av en arkivperiode
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Settes automatisk til samme dato som *M602 avsluttetDato*
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal kunne endres manuelt.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Det kan forekomme tilfeller hvor sluttdatoen ikke er identisk med
        datoen arkivdelen ble avsluttet.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M109**
-     - **Navn**
-     - **forfallsdato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M109
+   * - Navn
+     - forfallsdato
+   * - Definisjon
      - Dato som angir fristen for når et inngående dokument må være
        besvart
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Forfallsdato kan være angitt som en betingelse i det inngående
        dokumentet, men kan også angis på grunnlag av M104 mottattDato
        eller M103 dokumentetsDato
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M110**
-     - **Navn**
-     - **offentlighetsvurdertDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M110
+   * - Navn
+     - offentlighetsvurdertDato
+   * - Definisjon
      - Datoen da offentlighetsvurdering ble foretatt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk knyttet til funksjonalitet for skjerming
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M111**
-     - **Navn**
-     - **presedensDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M111
+   * - Navn
+     - presedensDato
+   * - Definisjon
      - Datoen på presedensen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe* eller *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres ved opprettelse av presedens.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M112**
-     - **Navn**
-     - **journalStartDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M112
+   * - Navn
+     - journalStartDato
+   * - Definisjon
      - Startdato for journalperiodene som inngår i avleveringspakken.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Egne filer med journalutskrift for løpende og offentlig journal:
        *loependeJournal.xml* og *offentligJournal.xml*.
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres når avleveringspakken produseres
-   * - **Arv**
+   * - Arv
      - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Startdato skal selekteres på *M101 journaldato*
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Startdatoen vil vanligvis være identisk med *M107
        arkivperiodeStartdato*
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M113**
-     - **Navn**
-     - **journalSluttDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M113
+   * - Navn
+     - journalSluttDato
+   * - Definisjon
      - Sluttdato for journalperiodene som inngår i avleveringspakken.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Egne filer med journalutskrift for løpende og offentlig journal:
        *loependeJournal.xml* og *offentligJournal.xml*.
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres når avleveringspakken produseres
-   * - **Arv**
+   * - Arv
      - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Sluttdato skal selekteres på *M101 journaldato*
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Sluttdatoen vil vanligvis være identisk med *M108
        arkivperiodeSluttdato*
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M114**
-     - **Navn**
-     - **avleveringspakkeStartDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M114
+   * - Navn
+     - avleveringspakkeStartDato
+   * - Definisjon
      - Startdato for produksjon av avleveringspakken.
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - Overordnet informasjon om innholdet i avleveringspakken.
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres når avleveringspakken produseres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M115**
-     - **Navn**
-     - **avleveringspakkeSluttDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M115
+   * - Navn
+     - avleveringspakkeSluttDato
+   * - Definisjon
      - Sluttdato for produksjon av avleveringspakken.
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - Overordnet informasjon om innholdet i avleveringspakken.
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres når avleveringspakken produseres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 Referanser
 ----------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M202**
-     - **Navn**
-     - **referanseForloeper**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M202
+   * - Navn
+     - referanseForloeper
+   * - Definisjon
      - Referanse til den arkivdelen som er forløper for denne
        arkivdelen, dvs. inneholder forrige arkivperiode.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når arkivdelen som er arvtaker opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M203**
-     - **Navn**
-     - **referanseArvtaker**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M203
+   * - Navn
+     - referanseArvtaker
+   * - Definisjon
      - Referanse til den arkivdelen som er arvtaker for denne
        arkivdelen, dvs. inneholder neste arkivperiode.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres når det opprettes en arkivdel som defineres som
        arvtaker til en eksisterende arkivdel
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M208**
-     - **Navn**
-     - **referanseArkivdel**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M208
+   * - Navn
+     - referanseArkivdel
+   * - Definisjon
      - Referanse til arkivdelen som denne arkivenheten er tilknyttet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk, kan overstyres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Mapper, registreringer eller dokumentbeskrivelser som skal ha
        annen skjerming, kassasjonsbestemmelse eller dokumentmedium
        (fysisk/elektronisk) enn resten av dokumentene som tilhører
@@ -2666,239 +1893,160 @@ Referanser
        gjennom selve arkivstrukturen.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M209**
-     - **Navn**
-     - **referanseSekundaerKlassifikasjon**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M209
+   * - Navn
+     - referanseSekundaerKlassifikasjon
+   * - Definisjon
      - Referanse til sekundærklassifikasjon. Kan også referere til flere
        enn én sekundær klassifikasjon (tertiærklassifikasjon osv.)
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres ved klassifikasjon
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kan også brukes for å bygge opp mangefasettert klassifikasjon.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M210**
-     - **Navn**
-     - **referanseTilMappe**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M210
+   * - Navn
+     - referanseTilMappe
+   * - Definisjon
      - Kryssreferanse til en *mappe* fra en annen *mappe* eller
        *registrering*
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når kryssreferanse opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M212**
-     - **Navn**
-     - **referanseTilRegistrering**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M212
+   * - Navn
+     - referanseTilRegistrering
+   * - Definisjon
      - Kryssreferanse til en *registrering* fra en annen *registrering*
        eller *mappe*
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe*, *registrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når en kryssreferanse opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
+   * - Kommentarer
      - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
-     - 
-   * - **Nr**
-     - **M215**
-     - **Navn**
-     - **referanseAvskrivesAvJournalpost**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M215
+   * - Navn
+     - referanseAvskrivesAvJournalpost
+   * - Definisjon
      - Referanse til en eller flere journalposter som avskriver denne
        journalposten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk ved avskrivning
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M217**
-     - **Navn**
-     - **tilknyttetRegistreringSom**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M217
+   * - Navn
+     - tilknyttetRegistreringSom
+   * - Definisjon
      - Angivelse av hvilken "rolle" dokumentet har i forhold til
        registreringen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk eller manuelt når et dokument blir
        tilknyttet en registrering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Hoveddokument"
 
        - "Vedlegg"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M218**
-     - **Navn**
-     - **referanseDokumentfil**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M218
+   * - Navn
+     - referanseDokumentfil
+   * - Definisjon
      - Referanse til filen som inneholder det elektroniske dokumentet
        som dokumentobjektet beskriver
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når et dokument tilknyttes en
        registrering, når det arkiveres flere versjoner av et dokument,
        når det lages en egen variant av dokumentet og når dokumentet
        konverteres til nye formater
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Referansen skal være en "sti" (dvs. også inneholde
        katalogstrukturen) til filnavnet som gjør det mulig å
        identifisere riktig fil i et arkivuttrekk. Stien skal angis
        relativt i forhold til filen *arkivstruktur.xml*.
-   * - **Nr**
-     - **M219**
-     - **Navn**
-     - **referanseTilKlasse**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M219
+   * - Navn
+     - referanseTilKlasse
+   * - Definisjon
      - Referanse til en annen klasse
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *Klasse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres vanligvis manuelt når klassifikasjonssystemet
        opprettes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - 
 
        - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kryssreferansen kan gå til en eller flere klasser innenfor samme
        klassifikasjonssystem, og til en eller flere klasser i andre
        klassifika­sjonssystem. Kan brukes for å knytte sammen beslektede
@@ -2906,140 +2054,96 @@ Referanser
        klassifikasjonssystemet.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M221**
-     - **Navn**
-     - **referanseForrigeMoete**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M221
+   * - Navn
+     - referanseForrigeMoete
+   * - Definisjon
      - Referanse til forrige utvalgsmøte
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *Moetemappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - 
 
        - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M222**
-     - **Navn**
-     - **referanseNesteMoete**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M222
+   * - Navn
+     - referanseNesteMoete
+   * - Definisjon
      - Referanse til neste utvalgsmøte
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *Moetemappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - 
 
        - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M223**
-     - **Navn**
-     - **referanseTilMoeteregistrering**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M223
+   * - Navn
+     - referanseTilMoeteregistrering
+   * - Definisjon
      - Referanse til en annen møteregistrering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *Moeteregistrering*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - 
 
        - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kan brukes for å knytte sammen dokumenter som tilhører samme
        "møtesak" (Møtemappen har ikke noe eget nivå for møtesaker.)
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M224**
-     - **Navn**
-     - **referanseFraMoeteregistrering**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M224
+   * - Navn
+     - referanseFraMoeteregistrering
+   * - Definisjon
      - Referanse fra en annen møteregistrering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moeteregistrering*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - 
 
        - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kan brukes for å knytte sammen dokumenter som tilhører samme
        "møtesak"
 
@@ -3047,33 +2151,24 @@ Arkiv- og saksbehandlingsfunksjonalitet
 ---------------------------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M300**
-     - **Navn**
-     - **dokumentmedium**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M300
+   * - Navn
+     - dokumentmedium
+   * - Definisjon
      - Angivelse av om arkivenheten inneholder fysiske dokumenter,
        elektroniske dokumenter eller en blanding av fysiske og
        elektroniske dokumenter
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Arves fra overordnet nivå, kan overstyres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Fysisk arkiv"
@@ -3081,9 +2176,7 @@ Arkiv- og saksbehandlingsfunksjonalitet
        - "Elektronisk arkiv"
 
        - "Blandet fysisk og elektronisk arkiv"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Obligatorisk ved blanding av fysisk og elektronisk arkiv. Er hele
        arkivet enten fysisk eller elektronisk, er det tilstrekkelig med
        verdi på arkivnivå. Er en hel arkivdel enten fysisk eller
@@ -3091,94 +2184,62 @@ Arkiv- og saksbehandlingsfunksjonalitet
        Dersom underordnede arkivdeler inneholder både fysiske og
        elektroniske dokumenter, må informasjon om dette arves nedover i
        hierarkiet. Se også kommentar til *M208 referanseArkivdel.*
-   * - **Nr**
-     - **M301**
-     - **Navn**
-     - **oppbevaringssted**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M301
+   * - Navn
+     - oppbevaringssted
+   * - Definisjon
      - Stedet hvor de fysiske dokumentene oppbevares.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Arves fra overordnet nivå, kan overstyres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Kan være angivelse av rom, hylle, skap osv. Overordnede
        arkivenheter (f.eks. en arkivdel) kan oppbevares på flere steder.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M302**
-     - **Navn**
-     - **partNavn**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M302
+   * - Navn
+     - partNavn
+   * - Definisjon
      - Navn på virksomhet eller person som er part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk fra fagsystem
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M303**
-     - **Navn**
-     - **partRolle**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M303
+   * - Navn
+     - partRolle
+   * - Definisjon
      - Angivelse av rollen til parten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk fra fagsystem
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Her er det mange tenkelige roller, f.eks.
 
        - Klient
@@ -3188,75 +2249,51 @@ Arkiv- og saksbehandlingsfunksjonalitet
        - Formynder
 
        - Advokat
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M304**
-     - **Navn**
-     - **antallVedlegg**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M304
+   * - Navn
+     - antallVedlegg
+   * - Definisjon
      - Antall fysiske vedlegg til et fysisk hoveddokument
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M305**
-     - **Navn**
-     - **administrativEnhet**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M305
+   * - Navn
+     - administrativEnhet
+   * - Definisjon
      - Navn på avdeling, kontor eller annen administrativ enhet som har
        ansvaret for saksbehandlingen.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe, journalpost, moeteregistrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk f.eks. på grunnlag av innlogget bruker,
        kan overstyres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Merk at på journalpostnivå grupperes *administrativEnhet* sammen
        med *M307 saksbehandler* inn i korrespondansepart. Dette
        muliggjør individuell behandling når det er flere mottakere, noe
@@ -3264,276 +2301,187 @@ Arkiv- og saksbehandlingsfunksjonalitet
        opp.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M306**
-     - **Navn**
-     - **saksansvarlig**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M306
+   * - Navn
+     - saksansvarlig
+   * - Definisjon
      - Navn på person som er saksansvarlig
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk på grunnlag av innlogget bruker eller
        annen saksbehandlingsfunksjonalitet (f.eks. saksfordeling), kan
        overstyres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja til journalpost, jf. *M307 saksbehandler*
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M307**
-     - **Navn**
-     - **saksbehandler**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M307
+   * - Navn
+     - saksbehandler
+   * - Definisjon
      - Navn på person som er saksbehandler
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, moeteregistrering*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk på grunnlag av innlogget bruker eller
        annen saksbehandlingsfunksjonalitet (f.eks. saksfordeling), kan
        overstyres manuelt.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja fra saksmappe til journalpost, jf. *M306* *saksansvarlig.*
        Saksansvarlig og saksbehandler vil i mange tilfeller være samme
        person.
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Merk at *saksbehandler* grupperes inn i korrespondansepart på
        journalpostnivå. Se kommentar til *M305 administrativEnhet*.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M308**
-     - **Navn**
-     - **journalenhet**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M308
+   * - Navn
+     - journalenhet
+   * - Definisjon
      - Navn på enhet som har det arkivmessige ansvaret for
        kvalitetssikring av arkivdanningen, og eventuelt registrering
        (journalføring) og arkivering av fysiske dokumenter
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe, journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk på grunnlag av innlogget bruker, kan
        overstyres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja fra saksmappe til journalpost
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Er ikke lenger obligatorisk i Noark 5. Journalenhet er helt
        uavhengig av administrativ enhet. Kan f.eks. brukes som
        seleksjonskriterium ved produksjon av rapporter. Det anbefales
        ikke å knytte tilgangsrettigheter til journalenhet.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M309**
-     - **Navn**
-     - **utlaantTil**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M309
+   * - Navn
+     - utlaantTil
+   * - Definisjon
      - Navnet på person som har lånt en fysisk saksmappe eller dokument
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe, journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved utlån
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Utlån skal også kunne registreres etter at en saksmappe er
        avsluttet, eller at dokumentene i en journalpost ble arkivert
-   * - **Kommentarer**
+   * - Kommentarer
      - 
-     - 
-     - 
-   * - **Nr**
-     - **M310**
-     - **Navn**
-     - **merknadstekst**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M310
+   * - Navn
+     - merknadstekst
+   * - Definisjon
      - Merknad fra saksbehandler, leder eller arkivpersonale.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering og dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M311**
-     - **Navn**
-     - **presedensHjemmel**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M311
+   * - Navn
+     - presedensHjemmel
+   * - Definisjon
      - Lovparagrafen som saken eller journalposten danner presedens for
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe eller journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved opprettelse av presedens
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M312**
-     - **Navn**
-     - **rettskildefaktor**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M312
+   * - Navn
+     - rettskildefaktor
+   * - Definisjon
      - En argumentkilde som brukes til å løse rettslige problemer. En
        retts­anvender som skal ta stilling til et juridisk spørsmål, vil
        ta utgangspunkt i en rettskildefaktor.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe eller journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved opprettelse av presedens
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - En rettskildefaktor kan være en lov- eller forskriftstekst,
        lovforarbeider, domstolspraksis, andre myndigheters praksis,
        privates praksis (kontraktspraksis), rettsoppfatninger, reelle
        hensyn, folkerett, EU-/ EØS-rett mv.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M313**
-     - **Navn**
-     - **seleksjon**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M313
+   * - Navn
+     - seleksjon
+   * - Definisjon
      - Beskrivelse av kriteriene som er brukt ved seleksjon av
        journalrapportenes innhold.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Egne filer med journalutskrift for løpende og offentlig journal:
        *loependeJournal.xml* og *offentligJournal.xml*
-   * - **Kilde**
+   * - Kilde
      - 
+   * - Arv
      - 
+   * - Betingelser
      - 
-   * - **Arv**
-     - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Både løpende og offentlig journal er i utgangspunktet selektert
        etter journaldato. Andre kriterier kan eventuelt brukes i
        tillegg.
@@ -3542,436 +2490,291 @@ Møtebehandling
 --------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M370**
-     - **Navn**
-     - **utvalg**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M370
+   * - Navn
+     - utvalg
+   * - Definisjon
      - Navn på utvalget som avholdt møte
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moetemappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres ved opprettelsen av møtemappen
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M371**
-     - **Navn**
-     - **moetested**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M371
+   * - Navn
+     - moetested
+   * - Definisjon
      - Sted hvor møtet ble avholdt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moetemappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved opprettelsen av møtemappen
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M372**
-     - **Navn**
-     - **moetedeltakerNavn**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M372
+   * - Navn
+     - moetedeltakerNavn
+   * - Definisjon
      - Navn på person som var til stedet på møtet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moetemappe*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M373**
-     - **Navn**
-     - **moetedeltakerFunksjon**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M373
+   * - Navn
+     - moetedeltakerFunksjon
+   * - Definisjon
      - Funksjon eller rolle til personen som deltok på møtet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *moetemappe*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske typer. Aktuelle verdier kan f.eks. være:
 
        - "Møteleder"
 
        - "Referent"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
    * - 
-     - 
-     - 
      - 
 
 Korrespondanse
 --------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M400**
-     - **Navn**
-     - **korrespondansepartNavn**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M400
+   * - Navn
+     - korrespondansepartNavn
+   * - Definisjon
      - Navn på person eller organisasjon som er avsender eller mottaker
        av dokumentet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *Korrespondansepart*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk fra dokumentet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Navn på korrespondansepart forekommer én gang innenfor objektet
        korrespondansepart, men denne kan forekomme flere ganger innenfor
        en journalpost. De samme gjelder alle elementene nedenfor.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M406**
-     - **Navn**
-     - **postadresse**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M406
+   * - Navn
+     - postadresse
+   * - Definisjon
      - Postadressen til en avsender /mottaker eller part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *korrespondansepart, part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres med informasjon hentet fra dokumentet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - En postadresse kan angis som flere elementer ("adresselinjer"),
        noe som kan være aktuelt ved bestemte utenlandske adresser
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M407**
-     - **Navn**
-     - **postnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M407
+   * - Navn
+     - postnummer
+   * - Definisjon
      - Postnummeret til en avsender /mottaker eller part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *korrespondansepart, part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk fra dokumentet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M408**
-     - **Navn**
-     - **poststed**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M408
+   * - Navn
+     - poststed
+   * - Definisjon
      - Poststedet til en avsender/mottaker eller part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *korrespondansepart, part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk fra dokumentet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M409**
-     - **Navn**
-     - **land**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M409
+   * - Navn
+     - land
+   * - Definisjon
      - Land dersom adressen er i utlandet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *korrespondansepart, part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk fra dokumentet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M410**
-     - **Navn**
-     - **epostadresse**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M410
+   * - Navn
+     - epostadresse
+   * - Definisjon
      - E-postadressen til en avsender/mottaker eller part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *korrespondansepart, part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk fra dokumentet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M411**
-     - **Navn**
-     - **telefonnummer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M411
+   * - Navn
+     - telefonnummer
+   * - Definisjon
      - Telefonnummeret til en avsender/mottaker eller part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *korrespondansepart, part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M412**
-     - **Navn**
-     - **kontaktperson**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M412
+   * - Navn
+     - kontaktperson
+   * - Definisjon
      - Kontaktperson hos en organisasjon som er avsender eller mottaker,
        eller part
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *korrespondansepart, part*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M413**
-     - **Navn**
-     - **eksternReferanse**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M413
+   * - Navn
+     - eksternReferanse
+   * - Definisjon
      - «Vår referanse» på inngående journalposter og «Deres referanse»
        på utgående journalposter
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - Journalpost
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt eller automatisk
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. _section-4:
@@ -3980,32 +2783,23 @@ Bevaring og kassasjon
 ---------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M450**
-     - **Navn**
-     - **kassasjonsvedtak**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M450
+   * - Navn
+     - kassasjonsvedtak
+   * - Definisjon
      - Handling som skal utføres ved bevaringstidens slutt.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, klasse, mappe, registrering, dokument­beskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved opprettelse av *arkivdel* eller *klasse*.
        Arves til underliggende enheter, men kan endres manuelt.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Kasseres",
@@ -4015,110 +2809,75 @@ Bevaring og kassasjon
        Valgfri verdi:
 
        - "Bevares"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M451**
-     - **Navn**
-     - **bevaringstid**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M451
+   * - Navn
+     - bevaringstid
+   * - Definisjon
      - Antall år dokumentene som tilhører denne arkivdelen skal bevares.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, klasse, mappe, registrering, dokument­beskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres ved opprettelse av *arkivdel* eller *klasse*. Arves
        til underliggende enheter, men kan endres manuelt.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Knyttes til verdien «Kasseres» på M450 kassasjonsvedtak
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Tidspunktet for når bevaringstiden starter å løpe, vil vanligvis
        være når en mappe avsluttes. Men andre regler kan være aktuelle.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M452**
-     - **Navn**
-     - **kassasjonsdato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M452
+   * - Navn
+     - kassasjonsdato
+   * - Definisjon
      - Dato for når dokumentene som tilhører denne arkivenheten skal
        kunne kasseres, eller vurderes for bevaring og kassasjon på ny
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Datoen beregnes automatisk på grunnlag av *M451 bevaringstid*,
        eller registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Knyttes til verdien «Kasseres» på M450 kassasjonsvedtak
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M453**
-     - **Navn**
-     - **kassasjonshjemmel**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M453
+   * - Navn
+     - kassasjonshjemmel
+   * - Definisjon
      - Angivelse av hjemmel for kassasjon
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, klasse, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres ved opprettelse av *arkivdel* eller *klasse*. Arves
        til underliggende enheter, men kan endres manuelt
-   * - **Arv**
+   * - Arv
      - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Knyttes til verdien «Kasseres» på M450 kassasjonsvedtak
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Hjemmel kan f.eks. være Riksarkivarens bevarings- og
        kassasjons­vedtak.
 
@@ -4126,33 +2885,24 @@ Skjerming og gradering
 ----------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M500**
-     - **Navn**
-     - **tilgangsrestriksjon**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M500
+   * - Navn
+     - tilgangsrestriksjon
+   * - Definisjon
      - Angivelse av at dokumentene som tilhører arkivenheten ikke er
        offentlig tilgjengelig i henhold til offentlighetsloven eller av
        en annen grunn
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, klasse, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatorisk verdi:
 
        "Unntatt offentlighet"
@@ -4164,64 +2914,44 @@ Skjerming og gradering
        "Klientsaker"
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M501**
-     - **Navn**
-     - **skjermingshjemmel**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M501
+   * - Navn
+     - skjermingshjemmel
+   * - Definisjon
      - Henvisning til hjemmel (paragraf) i offentlighetsloven,
        sikkerhetsloven eller beskyttelsesinstruksen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, klasse, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M502**
-     - **Navn**
-     - **skjermingMetadata**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M502
+   * - Navn
+     - skjermingMetadata
+   * - Definisjon
      - Angivelse av hvilke metadataelementer som skal skjermes.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, klasse, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Skjerming klasseID"
@@ -4251,9 +2981,7 @@ Skjerming og gradering
        - «Skjerming personidentifikator»
 
        - «Skjerming enhetsidentifikator»
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Skjerming av klasseID (arkivnøkkel, arkivkode) er f.eks. aktuelt
        når identifikasjonen er et fødselsnummer. Dersom utvalgte ord fra
        tittel skjermes, er metadataelementet *M025 offentligTittel*
@@ -4265,140 +2993,98 @@ Skjerming og gradering
        vurdert.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M503**
-     - **Navn**
-     - **skjermingDokument**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M503
+   * - Navn
+     - skjermingDokument
+   * - Definisjon
      - Angivelse av at hele dokumentet eller deler av det må skjermes.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved valg fra liste eller annen
        funksjonalitet, kan også registreres automatisk
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Skjerming av hele dokumentet"
 
        - "Skjerming av deler av dokumentet"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Dersom deler av dokumentet skal skjermes, må dokumentet også
        finnes i en variant. Her må all informasjon som skal skjermes,
        være "sladdet".
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M504**
-     - **Navn**
-     - **skjermingsvarighet**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M504
+   * - Navn
+     - skjermingsvarighet
+   * - Definisjon
      - Antall år skjermingen skal opprettholdes.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, klasse, mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk knyttet til valg av tilgangskode, kan
        registreres manuelt.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Tidspunktet for når skjermingsvarigheten starter å løpe, vil
        vanligvis være når journalposten ble registrert, men det skal
        være mulig med andre regler.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M505**
-     - **Navn**
-     - **skjermingOpphoererDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M505
+   * - Navn
+     - skjermingOpphoererDato
+   * - Definisjon
      - Datoen skjermingen skal oppheves.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Datoen beregnes automatisk på grunnlag av *M504
        skjermingsvarighet*
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M506**
-     - **Navn**
-     - **gradering**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M506
+   * - Navn
+     - gradering
+   * - Definisjon
      - Angivelse av at dokumentene er gradert i henhold til
        sikkerhetsloven eller beskyttelsesinstruksen.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt ved valg fra liste, kan også registres
        automatisk
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Strengt hemmelig (sikkerhetsgrad)"
@@ -4414,41 +3100,30 @@ Skjerming og gradering
        - "Strengt fortrolig (beskyttelsesgrad)"
 
        Disse verdiene har et hierarkisk forhold seg i mellom
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Dokumenter gradert "Strengt hemmelig", "Hemmelig",
        "Konfidensielt" og "Strengt fortrolig" skal føres i en egen
        journal som i sin helhet er unntatt fra innsyn.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M507**
-     - **Navn**
-     - **elektroniskSignaturSikkerhetsnivaa**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M507
+   * - Navn
+     - elektroniskSignaturSikkerhetsnivaa
+   * - Definisjon
      - Angivelse av hvilket sikkerhetsnivå som ble brukt ved forsendelse
        og mottak av elektroniske dokumenter
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, dokumentbeskrivelse, dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk knyttet til funksjonalitet for elektronisk
        signatur
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Aktuelle verdier:
 
        - "Symmetrisk kryptert"
@@ -4458,47 +3133,34 @@ Skjerming og gradering
        - "Sendt med PKI/"person standard"-sertifikat"
 
        - "Sendt med PKI/"person høy"-sertifikat"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M508**
-     - **Navn**
-     - **elektroniskSignaturVerifisert**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M508
+   * - Navn
+     - elektroniskSignaturVerifisert
+   * - Definisjon
      - Angivelse av om et dokument er mottatt med elektronisk signatur,
        og om signaturen er verifisert.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, dokumentbeskrivelse, dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk knyttet til funksjonalitet for elektronisk
        signatur
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Signatur påført, ikke verifisert"
 
        - "Signatur påført og verifisert"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Dersom signaturen er verifisert, skal det logges hvem som
        verifiserte den og når det skjedde
 
@@ -4506,66 +3168,46 @@ Brukeradministrasjon og administrasjonsstruktur
 -----------------------------------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M580**
-     - **Navn**
-     - **brukerNavn**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M580
+   * - Navn
+     - brukerNavn
+   * - Definisjon
      - Navn på bruker av en Noark 5-løsning
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Brukeradministrasjon inngår ikke i arkivstrukturen
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt av administrator eller hentes automatisk fra
        ekstern brukerkatalog eller tilsvarende
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Navn på bruker vil registreres mange steder i arkivstrukturen,
        f.eks. som saksansvarlig eller saksbehandler, og ved forskjellige
        typer logging.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M581**
-     - **Navn**
-     - **brukerRolle**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M581
+   * - Navn
+     - brukerRolle
+   * - Definisjon
      - Rollen til en bruker av en Noark 5-løsning.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Brukeradministrasjon inngår ikke i arkivstrukturen
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske verdier. Aktuelle verdier kan være:
 
        - "Arkivansvarlig"
@@ -4575,107 +3217,74 @@ Brukeradministrasjon og administrasjonsstruktur
        - "Leder"
 
        - "Saksbehandler"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M582**
-     - **Navn**
-     - **brukerstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M582
+   * - Navn
+     - brukerstatus
+   * - Definisjon
      - Status til en bruker av en Noark 5-løsning.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Brukeradministrasjon inngår ikke i arkivstrukturen
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske verdier. Aktuelle verdier kan være:
 
        - "Ansatt"
 
          - "Sluttet"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M583**
-     - **Navn**
-     - **administrativEnhetNavn**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M583
+   * - Navn
+     - administrativEnhetNavn
+   * - Definisjon
      - Navn på administrativ enhet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Administrasjonsstrukturen inngår ikke i arkivstrukturen
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Navn på administrativ enhet vil registreres flere steder i
        arkivstrukturen, f.eks. sammen med saksansvarlig eller
        saksbehandler på saksmappe eller journalpost.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M584**
-     - **Navn**
-     - **administrativEnhetsstatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M584
+   * - Navn
+     - administrativEnhetsstatus
+   * - Definisjon
      - Status til den administrative enheten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Administrasjonsstrukturen inngår ikke i arkivstrukturen
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt av administrator
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Ingen obligatoriske verdier. Aktuelle verdier kan være:
 
        - "Aktiv enhet"
@@ -4683,571 +3292,384 @@ Brukeradministrasjon og administrasjonsstruktur
        - "Passiv enhet"
 
        - «Avsluttet enhet»
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M585**
-     - **Navn**
-     - **referanseOverordnetEnhet**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M585
+   * - Navn
+     - referanseOverordnetEnhet
+   * - Definisjon
      - Referanse til enhet som er direkte overordnet denne enheten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Administrasjonsstrukturen inngår ikke i arkivstrukturen
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt av administrator
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 Logging av hendelser
 --------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M600**
-     - **Navn**
-     - **opprettetDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M600
+   * - Navn
+     - opprettetDato
+   * - Definisjon
      - Dato og klokkeslett når arkivenheten ble opprettet/registrert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, klassifikasjonssystem, klasse, mappe,
        registrering, dokumentbeskrivelse, dokumentobjekt*, også
        *presedens*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet ved opprettelse av enheten
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M601**
-     - **Navn**
-     - **opprettetAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M601
+   * - Navn
+     - opprettetAv
+   * - Definisjon
      - Navn på person eller system som opprettet/registrerte
        arkivenheten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, klassifikasjonssystem, klasse, mappe,
        registrering, dokumentbeskrivelse, dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet ved opprettelse av enheten
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M602**
-     - **Navn**
-     - **avsluttetDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M602
+   * - Navn
+     - avsluttetDato
+   * - Definisjon
      - Dato og klokkeslett når arkivenheten ble avsluttet/lukket
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, klassifikasjonssystem, klasse og mappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet når enheten avsluttes
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres. Obligatorisk dersom arkivdelen er
        avsluttet.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M603**
-     - **Navn**
-     - **avsluttetAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M603
+   * - Navn
+     - avsluttetAv
+   * - Definisjon
      - Navn på person eller system som avsluttet/lukket arkivenheten
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkiv, arkivdel, klassifikasjonssystem, klasse, mappe,
        registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet ved avslutning av enheten
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres. Obligatorisk dersom arkivenheten er
        avsluttet.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M604**
-     - **Navn**
-     - **arkivertDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M604
+   * - Navn
+     - arkivertDato
+   * - Definisjon
      - Dato og klokkeslett når alle dokumentene som er tilknyttet
        registreringen ble arkivert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved utførelse av en funksjon som markerer
        at dokumentene er arkivert. For journalposter kan dette knyttes
        til endring av journalstatus.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Arkivering innebærer at dokumentene blir "frosset", dvs. sperret
        for all videre redigering/endring
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M605**
-     - **Navn**
-     - **arkivertAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M605
+   * - Navn
+     - arkivertAv
+   * - Definisjon
      - Navn på person eller system som arkiverte dokumentet og frøs det
        for all videre redigering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved utførelse av en funksjon som markerer
        at dokumentene er arkivert. For journalposter kan dette knyttes
        til endring av journalstatus.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M609**
-     - **Navn**
-     - **antallJournalposter**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M609
+   * - Navn
+     - antallJournalposter
+   * - Definisjon
      - Antall journalposter i journalrapportene
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Egne filer med journalutskrift for løpende og offentlig journal:
        *loependeJournal.xml* og *offentligJournal.xml*.
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved produksjon av avleveringsuttrekk
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M611**
-     - **Navn**
-     - **merknadsdato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M611
+   * - Navn
+     - merknadsdato
+   * - Definisjon
      - Dato og klokkeslett når merknaden ble registrert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering og dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M612**
-     - **Navn**
-     - **merknadRegistrertAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M612
+   * - Navn
+     - merknadRegistrertAv
+   * - Definisjon
      - Navn på person eller system som har registrert merknaden
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering og dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av systemet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M613**
-     - **Navn**
-     - **slettetDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M613
+   * - Navn
+     - slettetDato
+   * - Definisjon
      - Dato og klokkeslett når et dokument ble slettet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når en tidligere versjon eller en variant
        av et dokument slettes.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Informasjon om sletting av dokumenter i produksjonsformat skal
        ikke avleveres. Sletting må ikke blandes sammen med kassasjon.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M614**
-     - **Navn**
-     - **slettetAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M614
+   * - Navn
+     - slettetAv
+   * - Definisjon
      - Navn på person som har utført en kontrollert sletting av
        dokumenter, eller sletting av versjoner, formater og varianter.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *arkivdel, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når et dokument blir slettet
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Sletting må ikke blandes sammen med kassasjon.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M615**
-     - **Navn**
-     - **konvertertDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M615
+   * - Navn
+     - konvertertDato
+   * - Definisjon
      - Dato og klokkeslett for når et dokument ble konvertert fra et
        filformat til et annet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved konvertering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M616**
-     - **Navn**
-     - **konvertertAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M616
+   * - Navn
+     - konvertertAv
+   * - Definisjon
      - Person eller system som har foretatt konverteringen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved konvertering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M617**
-     - **Navn**
-     - **avskrivningsdato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M617
+   * - Navn
+     - avskrivningsdato
+   * - Definisjon
      - Dato et dokument ble avskrevet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk nå avskrivning foretas
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M618**
-     - **Navn**
-     - **avskrevetAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M618
+   * - Navn
+     - avskrevetAv
+   * - Definisjon
      - Navn på person som har foretatt avskrivning
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når avskrivning foretas
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M619**
-     - **Navn**
-     - **avskrivningsmaate**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M619
+   * - Navn
+     - avskrivningsmaate
+   * - Definisjon
      - Måten en journalpost har blitt avskrevet på
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når konvertering utføres.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Besvart med brev"
@@ -5261,527 +3683,351 @@ Logging av hendelser
        - "Tatt til orientering"
 
        Det bør være mulig å definere egne verdier
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M620**
-     - **Navn**
-     - **tilknyttetDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M620
+   * - Navn
+     - tilknyttetDato
+   * - Definisjon
      - Datoen et dokument ble knyttet til en registrering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk nå tilknytning foretas
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M621**
-     - **Navn**
-     - **tilknyttetAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M621
+   * - Navn
+     - tilknyttetAv
+   * - Definisjon
      - Navn på person eller system som knyttet et dokument til en
        registrering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når tilknytning foretas
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M622**
-     - **Navn**
-     - **verifisertDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M622
+   * - Navn
+     - verifisertDato
+   * - Definisjon
      - Dato en elektronisk signatur ble verifisert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, dokumentbeskrivelse, dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når verifisering utføres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M623**
-     - **Navn**
-     - **verifisertAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M623
+   * - Navn
+     - verifisertAv
+   * - Definisjon
      - Navn på person som har verifisert en elektronisk signatur
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, dokumentbeskrivelse, dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når verifisering utføres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M624**
-     - **Navn**
-     - **graderingsdato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M624
+   * - Navn
+     - graderingsdato
+   * - Definisjon
      - Dato og klokkeslett når et dokument ble gradert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved gradering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M625**
-     - **Navn**
-     - **gradertAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M625
+   * - Navn
+     - gradertAv
+   * - Definisjon
      - Navn på person som foretok graderingen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved gradering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Ja
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M626**
-     - **Navn**
-     - **nedgraderingsdato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M626
+   * - Navn
+     - nedgraderingsdato
+   * - Definisjon
      - Dato og klokkeslett når et dokument ble nedgradert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved nedgradering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M627**
-     - **Navn**
-     - **nedgradertAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M627
+   * - Navn
+     - nedgradertAv
+   * - Definisjon
      - Navn på person som foretok nedgraderingen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe, registrering, dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved nedgradering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M628**
-     - **Navn**
-     - **presedensGodkjentDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M628
+   * - Navn
+     - presedensGodkjentDato
+   * - Definisjon
      - Dato og klokkeslett for når presedensen er godkjent
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe* eller *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk dersom det finnes funksjonalitet for å
        godkjenne presedenser
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M629**
-     - **Navn**
-     - **presedensGodkjentAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M629
+   * - Navn
+     - presedensGodkjentAv
+   * - Definisjon
      - Navn på person som har godkjent presedensen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *saksmappe* eller *journalpost*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk dersom det finnes funksjonalitet for å
        godkjenne presedenser
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M630**
-     - **Navn**
-     - **kassertDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M630
+   * - Navn
+     - kassertDato
+   * - Definisjon
      - Dato og klokkeslett når kassasjonen ble utført
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når kassasjon utføres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M631**
-     - **Navn**
-     - **kassertAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M631
+   * - Navn
+     - kassertAv
+   * - Definisjon
      - Navn på person som har utført kassasjonen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentbeskrivelse*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når kassasjon utføres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Skal ikke kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 Logging av arbeidsflyt og saksfordeling
 ---------------------------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M660**
-     - **Navn**
-     - **flytTil**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M660
+   * - Navn
+     - flytTil
+   * - Definisjon
      - Person som har mottatt for godkjennelse et dokument som har vært
        sendt på flyt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, arkivnotat*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke
        kunne endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M661**
-     - **Navn**
-     - **flytMottattDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M661
+   * - Navn
+     - flytMottattDato
+   * - Definisjon
      - Dato og klokkeslett et dokument på flyt ble mottatt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, arkivnotat*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke
        kunne endres.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M662**
-     - **Navn**
-     - **flytSendtDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M662
+   * - Navn
+     - flytSendtDato
+   * - Definisjon
      - Dato og klokkeslett et dokument på flyt ble sendt videre
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, arkivnotat*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke
        kunne endres.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M663**
-     - **Navn**
-     - **flytStatus**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M663
+   * - Navn
+     - flytStatus
+   * - Definisjon
      - Godkjennelse/ikke godkjennelse av dokumentet som er sendt på flyt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, arkivnotat*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Anbefalte verdier:
 
        - "Godkjent"
@@ -5789,300 +4035,201 @@ Logging av arbeidsflyt og saksfordeling
        - "Ikke godkjent"
 
        - "Sendt tilbake til saksbehandler med kommentarer"
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M664**
-     - **Navn**
-     - **flytMerknad**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M664
+   * - Navn
+     - flytMerknad
+   * - Definisjon
      - Merknad eller kommentar til et dokument som er sendt på flyt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, arkivnotat*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres manuelt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M665**
-     - **Navn**
-     - **flytFra**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M665
+   * - Navn
+     - flytFra
+   * - Definisjon
      - Person som har sendt et dokument på flyt
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *journalpost, arkivnotat*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk av funksjonalitet knyttet til arbeidsflyt
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatorisk dersom dokumentet har blitt sendt på flyt. Skal ikke
        kunne endres.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 Logging av endringer
 --------------------
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M680**
-     - **Navn**
-     - **referanseArkivenhet**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M680
+   * - Navn
+     - referanseArkivenhet
+   * - Definisjon
      - Referanse til arkivenheten (systemID) som inneholder
        metadata­elementet som ble endret
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Filen *endringslogg.xml*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved endring av metadata
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M681**
-     - **Navn**
-     - **referanseMetadata**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M681
+   * - Navn
+     - referanseMetadata
+   * - Definisjon
      - Navnet på metadataelementet som ble endret
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Filen *endringslogg.xml*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved endring av metadata
-   * - **Arv**
+   * - Arv
      - 
+   * - Betingelser
      - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M682**
-     - **Navn**
-     - **endretDato**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M682
+   * - Navn
+     - endretDato
+   * - Definisjon
      - Dato og klokkeslett når et metadataelement ble endret
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Filen *endringslogg.xml*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved endring av metadata
-   * - **Arv**
+   * - Arv
      - 
+   * - Betingelser
      - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M683**
-     - **Navn**
-     - **endretAv**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M683
+   * - Navn
+     - endretAv
+   * - Definisjon
      - Navn på person eller system som foretok en endring av metadata
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Filen *endringslogg.xml*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved endring av metadata
-   * - **Arv**
+   * - Arv
      - 
+   * - Betingelser
      - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M684**
-     - **Navn**
-     - **tidligereVerdi**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M684
+   * - Navn
+     - tidligereVerdi
+   * - Definisjon
      - Innholdet i metadataelementet før det ble endret
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Filen *endringslogg.xml*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved endring av metadata
-   * - **Arv**
+   * - Arv
      - 
+   * - Betingelser
      - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M685**
-     - **Navn**
-     - **nyVerdi**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M685
+   * - Navn
+     - nyVerdi
+   * - Definisjon
      - Det nye innholdet i metadataelementet
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - Filen endringslogg.xml
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved endring av metadata
-   * - **Arv**
+   * - Arv
      - 
+   * - Betingelser
      - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 Tekniske metadata
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M700**
-     - **Navn**
-     - **variantformat**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M700
+   * - Navn
+     - variantformat
+   * - Definisjon
      - Angivelse av hvilken variant et dokument forekommer i
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når dokumentet arkiveres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Obligatoriske verdier:
 
        - "Produksjonsformat"
@@ -6092,370 +4239,247 @@ Tekniske metadata
        - "Dokument hvor deler av innholdet er skjermet"
 
        Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M701**
-     - **Navn**
-     - **format**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M701
+   * - Navn
+     - format
+   * - Definisjon
      - Dokumentets filformat
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når dokumentet arkiveres
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Se M716 mimeType
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M702**
-     - **Navn**
-     - **formatDetaljer**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M702
+   * - Navn
+     - formatDetaljer
+   * - Definisjon
      - Nærmere spesifikasjon av dokuments format, f.eks. informasjon om
        komprimering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M705**
-     - **Navn**
-     - **sjekksum**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M705
+   * - Navn
+     - sjekksum
+   * - Definisjon
      - En verdi som beregnes ut fra innholdet i dokumentet, og som
        dermed gir integritetssikring til dokumentets innhold
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Påføres automatisk i forbindelse med eksport for avlevering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres. Sjekksummen skal være heksadesimal uten noen
        formatteringstegn.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M706**
-     - **Navn**
-     - **sjekksumAlgoritme**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M706
+   * - Navn
+     - sjekksumAlgoritme
+   * - Definisjon
      - Algoritmen som er brukt for å beregne sjekksummen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk i forbindelse med eksport for avlevering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres. Algoritmen som skal brukes inntil videre er
        SHA-256.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M707**
-     - **Navn**
-     - **filstoerrelse**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M707
+   * - Navn
+     - filstoerrelse
+   * - Definisjon
      - Størrelsen på fila i antall bytes oppgitt med desimaltall
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk i forbindelse med eksport for avlevering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M711**
-     - **Navn**
-     - **virksomhetsspesifikkeMetadata**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M711
+   * - Navn
+     - virksomhetsspesifikkeMetadata
+   * - Definisjon
      - Et overordnet metadataelement som kan inneholde egendefinerte
        metadata. Disse metadataene må da være spesifisert i et eller
        flere XML-skjema.
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *mappe*, *registrering, dokumentbeskrivelse, part*
-   * - **Kilde**
+   * - Kilde
      - 
+   * - Arv
      - 
+   * - Betingelser
      - 
-   * - **Arv**
-     - 
-     - 
-     - 
-   * - **Betingelser**
-     - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M712**
-     - **Navn**
-     - **konvertertFraFormat**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M712
+   * - Navn
+     - konvertertFraFormat
+   * - Definisjon
      - Formatet dokumentet hadde før det ble konvertert
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved konvertering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Dette vil vanligvis være produksjonsformatet, men kan også være
        et annet arkivformat.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M713**
-     - **Navn**
-     - **konvertertTilFormat**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M713
+   * - Navn
+     - konvertertTilFormat
+   * - Definisjon
      - Formatet dokumentet fikk etter konvertering
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk ved konvertering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Faste verdier bestemmes senere
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M714**
-     - **Navn**
-     - **konverteringsverktoey**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M714
+   * - Navn
+     - konverteringsverktoey
+   * - Definisjon
      - Navn på det IT-verktøyet som ble brukt til å foreta
        konverteringen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M715**
-     - **Navn**
-     - **konverteringskommentar**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M715
+   * - Navn
+     - konverteringskommentar
+   * - Definisjon
      - Kommentarer til konverteringen
-   * - **Arkivenhet**
-     - 
-     - 
+   * - Arkivenhet
      - *dokumentobjekt*
-   * - **Kilde**
+   * - Kilde
      - 
-     - 
-     - 
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
+   * - Betingelser
      - 
-     - 
-     - 
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - 
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M716**
-     - **Navn**
-     - **mimeType**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M716
+   * - Navn
+     - mimeType
+   * - Definisjon
      - Dokumentets MIME-type
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - dokumentobjekt
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk når et dokument overføres til arkivet
        eller settes av arkivklient
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - MIME-type for bruk når fil overføres via for eksempel HTTP og
        SMTP. MIME-typer er definert i IETF RFC 2046 og en katalog over
        offisielle verdier vedlikeholdes av Internet Assigned Numbers
@@ -6464,135 +4488,91 @@ Tekniske metadata
        PRONOM-koder.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M717**
-     - **Navn**
-     - **konvertertFraSjekksum**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M717
+   * - Navn
+     - konvertertFraSjekksum
+   * - Definisjon
      - En verdi som beregnes ut fra innholdet i dokumentet, og som
        dermed gir integritetssikring til dokumentets innhold
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - konvertering
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Påføres automatisk ved konvertering.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres. Sjekksummen skal være heksadesimal uten noen
        formatteringstegn.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Bruker samme verdier som M705 sjekksum.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M718**
-     - **Navn**
-     - **konvertertFraSjekksumAlgoritme**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M718
+   * - Navn
+     - konvertertFraSjekksumAlgoritme
+   * - Definisjon
      - Algoritmen som er brukt for å beregne konvertertFraSjekksum
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - konvertering
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk i forbindelse ved konvertering
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres. Kopi av algoritmen til dokumentobjekt for
        kildefil ved konvertering.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Bruker samme verdier som M706 sjekksumAlgoritme.
 
 .. list-table::
-   :widths: 4 9 6 53
+   :header-rows: 2
+   :stub-columns: 1
 
-   * - **Nr**
-     - **M719**
-     - **Navn**
-     - **konvertertTilSjekksum**
-   * - **Definisjon**
-     - 
-     - 
+   * - Nr
+     - M719
+   * - Navn
+     - konvertertTilSjekksum
+   * - Definisjon
      - En verdi som beregnes ut fra innholdet i dokumentet, og som
        dermed gir integritetssikring til dokumentets innhold
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - konvertering
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Påføres automatisk ved konvertering.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres. Sjekksummen skal være heksadesimal uten noen
        formatteringstegn.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Bruker samme verdier som M705 sjekksum.
-   * - 
-     - 
-     - 
-     - 
-   * - **Nr**
-     - **M720**
-     - **Navn**
-     - **konvertertTilSjekksumAlgoritme**
-   * - **Definisjon**
-     - 
-     - 
+
+.. list-table::
+   :header-rows: 2
+   :stub-columns: 1
+
+   * - Nr
+     - M720
+   * - Navn
+     - konvertertTilSjekksumAlgoritme
+   * - Definisjon
      - Algoritmen som er brukt for å beregne konvertertTilSjekksum
-   * - **Arkivenhet/objekt**
-     - 
-     - 
+   * - Arkivenhet/objekt
      - konvertering
-   * - **Kilde**
-     - 
-     - 
+   * - Kilde
      - Registreres automatisk i forbindelse med konvertering.
-   * - **Arv**
-     - 
-     - 
+   * - Arv
      - Nei
-   * - **Betingelser**
-     - 
-     - 
+   * - Betingelser
      - Kan ikke endres. Kopi av algoritmen til dokumentobjekt for målfil
        ved konvertering.
-   * - **Kommentarer**
-     - 
-     - 
+   * - Kommentarer
      - Bruker samme verdier som M706 sjekksumAlgoritme.

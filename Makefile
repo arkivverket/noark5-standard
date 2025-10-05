@@ -15,7 +15,8 @@ avledet/krav.rst: kapitler/1*.rst scripts/krav-rst2csv
 	./scripts/krav-rst2csv rst
 
 clean:
-	$(RM) -r build/dirhtml
+	$(RM) -r build/dirhtml/{_images,_sources,_static,avledet}
+	$(RM) build/dirhtml/*
 	unlink kapitler/avledet
 
 # Last ned filer til arkiv-mappen

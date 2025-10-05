@@ -3,20 +3,17 @@ Tips til oppdatering av teksten
 
 Dokumentet vedlikeholdes i RST-format.
 
-Spesifikasjonsteksten ligger i kapitler/-katalogen.  Oppføringene i
-metadatakatalogen vedlikeholdes som YAML-filer i metadata/-katalogen,
-og RST-filen kapitler/110-vedlegg_1_metadatakatalog-auto.rst utledes
-fra YAML-filene.  Figurer og bilder ligger i
-kapilter/media/-katalogen.  UML-diagrammer der beskrives i
-PlantUML-formatet som omformes til PNG-filer for bruk i HTML og
-PDF-utgave.
+Spesifikasjonsteksten ligger i kapitler/-katalogen. Figurer og bilder
+ligger i kapilter/media/-katalogen.
 
-For å bygge PDF fra RST-filene trengs det GNU make, python versjon 3,
-pandoc, dblatex og java (for PlantUML).  Med disse verktøyene
-installert sjekker en ut kildekoden fra git og kjører 'make' for å
+For å bygge en en nettside med
+`Sphinx <https://www.sphinx-doc.org/en/master/sphinx-nettside>`__ trengs
+GNU make og Python 3 med pakkene sphinx og furo. Med disse verktøyene
+installert sjekker en ut kildekoden fra Git og kjører ``make`` for å
 lage spesifikasjon.pdf.
 
-De fire første nivåene av overskrifter bruker '=', '-', '~' og '*'.
+De fire første nivåene av overskrifter bruker '=', '-', '~' og '^'
+(standard for Pandoc).
 
 Eksempel:
 
@@ -30,11 +27,11 @@ Undernivå 2
 ~~~~~~~~~~~
 
 Undernivå 3
-***********
+^^^^^^^^^^^
 
 For tabeller foretrekker vi '.. list-table::'-notasjonen, som gjør det
-enklere å styre kolonnebredde fra RST enn alternativene vi har funnet
-så langt.
+enklere å styre kolonnebredde fra RST enn alternativene vi har funnet så
+langt.
 
 En slik tabell ser for eksempel slik ut:
 
@@ -51,10 +48,3 @@ En slik tabell ser for eksempel slik ut:
      mulig å legge til flere underliggende *arkivdeler*.
    - B
    - Obligatorisk dersom arkivstatus brukes.
-
-UML-diagrammer gis undertekst og bredde med '.. |navn| figure::' , ala dette:
-
-.. |logo| figure:: ./kapitler/media/image1.png
-   :width: 20%
-
-   *Noark 5-logo*

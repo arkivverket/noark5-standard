@@ -6,6 +6,7 @@ __author__ = 'Petter Reinholdtsen'
 import glob
 import json
 import csv
+import sys
 
 import docutils.nodes
 import docutils.parsers.rst
@@ -83,9 +84,9 @@ def parse_rst(text: str) -> docutils.nodes.document:
     return document
 
 def main():
-    fmt = "tsv"
+    fmt = sys.argv[1]
     requirements = []
-    for filepath in sorted(glob.glob('kapitler/0*.rst')):
+    for filepath in sorted(glob.glob('kapitler/1*.rst')):
         #print("Processing %s" % filepath)
         with open(filepath, 'r', encoding='utf-8') as fh:
             content = fh.read()
@@ -121,18 +122,21 @@ def main():
     elif "rst" == fmt:
         with open('avledet/krav.rst', 'w', encoding='utf-8') as f:
             f.write("""
-.. list-table:: **Kravliste for Noark 5**
+Kravliste for Noark 5
+=====================
+
+.. list-table:: Kravliste for Noark 5
    :header-rows: 1
 
 """)
             first = "*"
             for key in requirements[0].keys():
-                f.write(" " + first + " - " + key + "\n")
+                f.write("   " + first + " - " + key + "\n")
                 first = " "
             for r in sorted(requirements, key=nrsort):
                 first = "*"
                 for key in r.keys():
-                    f.write(" " + first + " - " + r[key] + "\n")
+                    f.write("   " + first + " - " + r[key] + "\n")
                     first = " "
     return 0
 

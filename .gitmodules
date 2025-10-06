@@ -1,0 +1,3 @@
+[submodule "build/5"]
+	path = build/5
+	url = ssh://git@codeberg.org/noark/5.git

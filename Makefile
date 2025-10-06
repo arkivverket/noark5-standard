@@ -2,22 +2,24 @@
 
 SPHINX-BUILD = sphinx-build
 
-.PHONY: build/dirhtml
-build/dirhtml: kapitler/conf.py kapitler/*.rst avledet/krav.rst
+VERSION = 6.0
+.PHONY: build/5/v$(VERSION)
+build/5/v$(VERSION): kapitler/conf.py kapitler/*.rst avledet/krav.rst
 	mkdir -p $@
 	[ -h kapitler/avledet ] || ln -s ../avledet kapitler
 	$(SPHINX-BUILD) kapitler $@
+
+.PHONY: sphinx-clean
+sphinx-clean:
+	$(RM) -r build/5/v$(VERSION)/{_images,_sources,_static,avledet}
+	$(RM) build/5/v$(VERSION)/*
+	unlink kapitler/avledet
 
 # Rule useful for comparing official XSD with content of spesification
 avledet/krav.tsv: kapitler/1*.rst scripts/krav-rst2csv
 	./scripts/krav-rst2csv tsv
 avledet/krav.rst: kapitler/1*.rst scripts/krav-rst2csv
 	./scripts/krav-rst2csv rst
-
-clean:
-	$(RM) -r build/dirhtml/{_images,_sources,_static,avledet}
-	$(RM) build/dirhtml/*
-	unlink kapitler/avledet
 
 # Last ned filer til arkiv-mappen
 .PHONY: arkiv

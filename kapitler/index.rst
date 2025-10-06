@@ -5,6 +5,8 @@ Norsk arkivstandard
 
 Versjon 6.0
 
+24.09.2025
+
 .. figure:: media/image1.png
 
 Innhold

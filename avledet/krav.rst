@@ -1,6 +1,7 @@
-
 Kravliste for Noark 5
 =====================
+
+Last ned som tabulatorseparert liste (kan limes inn i regneark): :download:`krav.tsv <krav.tsv>`.
 
 .. list-table:: Kravliste for Noark 5
    :header-rows: 1
@@ -10,23 +11,27 @@ Kravliste for Noark 5
      - Type
      - Merknad
    * - 2.1
-     - For at en systemløsning skal være i overensstemmelse med Noark 5, må det være mulig å lage en avbildning av systemets fysiske datamodell mot standardens logiske datamodell, slik denne er beskrevet i Vedlegg 2: Metadata gruppert på objekter
+     - For at en systemløsning skal være i overensstemmelse med Noark 5, må det være mulig å lage en avbildning av systemets fysiske datamodell mot standardens logiske datamodell, slik denne er beskrevet i Vedlegg 2: *Metadata gruppert på objekter*
      - O
      - Kan gjøres i forbindelse med systemdesign, eller i ettertid for system som allerede er utviklet
    * - 2.2
-     - Det skal være mulig å opprette, lese, endre og slette metadata og utvalg av metadata i henhold til metadatabeskrivelsene i Vedlegg 1: Metadatakatalog, knyttet til arkivenheter og andre objekter i slik de er beskrevet i Vedlegg 2: Metadata gruppert på objekter
+     - Det skal være mulig å opprette, lese, endre og slette metadata og utvalg av metadata i henhold til metadatabeskrivelsene i Vedlegg 1: *Metadatakatalog*, knyttet til arkivenheter og andre objekter i slik de er beskrevet i Vedlegg 2: *Metadata gruppert på objekter*
      - O
      - 
    * - 2.3
-     - All opprettelse, lesing, endring og sletting av metadata og utvalg av metadata på arkivenheter og andre objekter skal logges i henhold til Vedlegg 3: Logging av endringer
+     - All opprettelse, lesing, endring og sletting av metadata og utvalg av metadata på arkivenheter og andre objekter skal logges i henhold til Vedlegg 3: *Logging av endringer*
      - O
      - 
    * - 2.4
-     - Arkivdokumenter skal inngå i en arkivstruktur som minst inneholder følgende arkivenheter:  arkiv, arkivdel, registrering, dokumentbeskrivelse og dokumentobjekt.
+     - Arkivdokumenter skal inngå i en arkivstruktur som minst inneholder følgende arkivenheter:
+
+       arkiv, arkivdel, registrering, dokumentbeskrivelse og dokumentobjekt.
      - O
      - 
    * - 2.5
-     - Journalføringspliktige saksdokumenter skal inngå i en arkivstruktur som minst skal inneholde følgende arkivenheter:  arkiv, arkivdel, klassifikasjonssystem, klasse, mappe, registrering, dokumentbeskrivelse og dokumentobjekt.
+     - Journalføringspliktige saksdokumenter skal inngå i en arkivstruktur som minst skal inneholde følgende arkivenheter:
+
+       arkiv, arkivdel, klassifikasjonssystem, klasse, mappe, registrering, dokumentbeskrivelse og dokumentobjekt.
      - O
      - Denne arkivstrukturen omtales som sakarkiv
    * - 2.6
@@ -62,7 +67,9 @@ Kravliste for Noark 5
      - B
      - Obligatorisk dersom det er mulig å endre arkivenheters tilknytning til overordnet arkivenhet
    * - 2.14
-     - Arkivenhetene mappe og registrering skal kunne være av forskjellig type.  Dette er i Vedlegg 2 Metadata gruppert på objekter løst gjennom spesialisering, ved at spesialiseringen har egne metadata i tillegg til arkivenheten
+     - Arkivenhetene mappe og registrering skal kunne være av forskjellig type.
+
+       Dette er i Vedlegg 2 *Metadata gruppert på objekter* løst gjennom spesialisering, ved at spesialiseringen har egne metadata i tillegg til arkivenheten
      - O
      - 
    * - 2.15
@@ -70,11 +77,11 @@ Kravliste for Noark 5
      - B
      - Obligatorisk for løsninger med journalføring
    * - 2.16
-     - Det bør være mulig for spesielt autoriserte brukere å opprette egne spesialiseringer av mappe og registrering, i tillegg til spesialiseringene som er definert i Vedlegg 2: Metadata gruppert på objekter.
+     - Det bør være mulig for spesielt autoriserte brukere å opprette egne spesialiseringer av mappe og registrering, i tillegg til spesialiseringene som er definert i Vedlegg 2: *Metadata gruppert på objekter*.
      - V
      - 
    * - 2.17
-     - Det bør være mulig å definere relevante tilleggsmetadata på alle arkivenheter og tilhørende objekt, utover det som er dokumentert i Vedlegg 2: Metadata gruppert på objekter.
+     - Det bør være mulig å definere relevante tilleggsmetadata på alle arkivenheter og tilhørende objekt, utover det som er dokumentert i Vedlegg 2: *Metadata gruppert på objekter.*
      - V
      - 
    * - 2.18
@@ -310,7 +317,24 @@ Kravliste for Noark 5
      - B
      - Obligatorisk for arkiv med journalføringspliktige dokumenter
    * - 6.10
-     - Rapporten Løpende journal skal vise hvilken sak journalposten inngår i, med informasjon om:  saksnummer,  sakens tittel,  administrativ enhet,  saksansvarlig og  hvilken arkivdel saken inngår i,  i tillegg til sakens klassifikasjon, samt at den skal vise opplysninger om journalpostens identifikasjon:  journalpostens løpenummer i saken,  journaldato,  dokumentets dato,  administrativ enhet,  journalposttittel, samt  korrespondansepartens navn og type,  i tillegg til opplysninger om eventuell tilgangsrestriksjon”
+     - Rapporten Løpende journal skal vise hvilken sak journalposten inngår i, med informasjon om:
+
+       - saksnummer,
+       - sakens tittel,
+       - administrativ enhet,
+       - saksansvarlig og
+       - hvilken arkivdel saken inngår i,
+
+       i tillegg til sakens klassifikasjon, samt at den skal vise opplysninger om journalpostens identifikasjon:
+
+       - journalpostens løpenummer i saken,
+       - journaldato,
+       - dokumentets dato,
+       - administrativ enhet,
+       - journalposttittel, samt
+       - korrespondansepartens navn og type,
+
+       i tillegg til opplysninger om eventuell tilgangsrestriksjon”
      - B
      - Obligatorisk for arkiv med journalføringspliktige dokumenter
    * - 6.11
@@ -318,7 +342,24 @@ Kravliste for Noark 5
      - B
      - Obligatorisk for arkiv med journalføringspliktige dokumenter
    * - 6.12
-     - Rapporten Offentlig journal skal vise hvilken sak journalpostene inngår i, med informasjon om:  saksnummer  sakens offentlige tittel,  i tillegg til sakens klassifikasjon, samt at den skal vise opplysninger om journalpostens identifikasjon, som:  journalpostens løpenummer i saken,  journaldato,  dokumentets dato,  administrativ enhet,  dokumentets offentlige tittel, samt  korrespondansepartens navn (med mindre navnet skal skjermes) og korrespondanseparttype (avsender eller mottaker, mv.),  opplysninger om innkomne dokumenters behandlingsoppfølging,  i tillegg til opplysninger om eventuell hjemmel for skjerming av journalopplysninger  Det er tillatt å tilgjengeliggjøre andre opplysninger om dokumentene”
+     - Rapporten Offentlig journal skal vise hvilken sak journalpostene inngår i, med informasjon om:
+
+       - saksnummer
+       - sakens offentlige tittel,
+
+       i tillegg til sakens klassifikasjon, samt at den skal vise opplysninger om journalpostens identifikasjon, som:
+
+       - journalpostens løpenummer i saken,
+       - journaldato,
+       - dokumentets dato,
+       - administrativ enhet,
+       - dokumentets offentlige tittel, samt
+       - korrespondansepartens navn (med mindre navnet skal skjermes) og korrespondanseparttype (avsender eller mottaker, mv.),
+       - opplysninger om innkomne dokumenters behandlingsoppfølging,
+
+       i tillegg til opplysninger om eventuell hjemmel for skjerming av journalopplysninger
+
+       Det er tillatt å tilgjengeliggjøre andre opplysninger om dokumentene”
      - B
      - Obligatorisk for arkiv med journalføringspliktige dokumenter
    * - 6.13
@@ -370,7 +411,9 @@ Kravliste for Noark 5
      - B
      - Obligatorisk ved registrering av presedens
    * - 8.1
-     - Løsningen skal ha funksjoner for å registrere metadata om bevaringstid og bevarings- eller kassasjonsvedtak på arkivenheter.  Vedtaket fastsetter hva som skal skje med dokumentene knyttet til arkivenheten når bevaringstiden opphører. Kassasjonsvedtaket kan si at dokumentene enten skal bevares, kasseres eller at de skal vurderes senere.
+     - Løsningen skal ha funksjoner for å registrere metadata om bevaringstid og bevarings- eller kassasjonsvedtak på arkivenheter.
+
+       Vedtaket fastsetter hva som skal skje med dokumentene knyttet til arkivenheten når bevaringstiden opphører. Kassasjonsvedtaket kan si at dokumentene enten skal bevares, kasseres eller at de skal vurderes senere.
      - O
      - 
    * - 8.2
@@ -382,7 +425,14 @@ Kravliste for Noark 5
      - O
      - 
    * - 8.4
-     - Løsningen bør legge til rette for at autoriserte brukere kan definere regler for fastsetting av kassasjonsdato på grunnlag av oppbevaringstid. For eksempel kan oppbevaringstid beregnes fra:  Dato for opprettelse av arkivenhet  Avslutning av arkivenhet  Dato for siste bruk av arkivenhet  Dato for definerte hendelser, som  klientens fødsel eller dødsfall, ødeleggelse av et objekt (f.eks. bygning, skip), eller andre hendelser som kan forutsette virksomhetsspesifikt datofelt
+     - Løsningen bør legge til rette for at autoriserte brukere kan definere regler for fastsetting av kassasjonsdato på grunnlag av oppbevaringstid. For eksempel kan oppbevaringstid beregnes fra:
+
+       - Dato for opprettelse av arkivenhet
+       - Avslutning av arkivenhet
+       - Dato for siste bruk av arkivenhet
+       - Dato for definerte hendelser, som
+
+       klientens fødsel eller dødsfall, ødeleggelse av et objekt (f.eks. bygning, skip), eller andre hendelser som kan forutsette virksomhetsspesifikt datofelt
      - V
      - 
    * - 8.5
@@ -402,7 +452,9 @@ Kravliste for Noark 5
      - O
      - 
    * - 8.9
-     - Det skal være mulig å lage en kassasjonsliste på grunnlag av kassasjonsdato, kassasjonsvedtak og administrativ enhet.  Kassasjonslisten skal gi en oversikt over arkivenheter, med identifikasjon og tittel for arkivenheten, administrativ tilhørighet og eventuell klassifikasjon, samt kassasjonsvedtak og kassasjonsdato.
+     - Det skal være mulig å lage en kassasjonsliste på grunnlag av kassasjonsdato, kassasjonsvedtak og administrativ enhet.
+
+       Kassasjonslisten skal gi en oversikt over arkivenheter, med identifikasjon og tittel for arkivenheten, administrativ tilhørighet og eventuell klassifikasjon, samt kassasjonsvedtak og kassasjonsdato.
      - O
      - 
    * - 8.10
@@ -410,15 +462,27 @@ Kravliste for Noark 5
      - O
      - 
    * - 8.11
-     - Løsningen skal legge til rette for eksport av metadata med tilhørende dokumenter for:  migrering til andre løsninger for videre forvaltning av dokumentasjonen internt i virksomheten,  overføring til løsninger i andre virksomheter som skal overta dokumentasjonen,  datauttrekk i systemuavhengige format som støtter bevaring utover systemets levetid, for eksempel basert på avleveringsformatet.
+     - Løsningen skal legge til rette for eksport av metadata med tilhørende dokumenter for:
+
+       - migrering til andre løsninger for videre forvaltning av dokumentasjonen internt i virksomheten,
+       - overføring til løsninger i andre virksomheter som skal overta dokumentasjonen,
+       - datauttrekk i systemuavhengige format som støtter bevaring utover systemets levetid, for eksempel basert på avleveringsformatet.
      - O
      - 
    * - 8.12
-     - Løsningen skal sikre at et datauttrekk for eksport:  er komplett, dvs. inneholder alle arkivenheter og dokumenter som skal være med,  inneholder alle obligatoriske og andre relevante metadata for arkivenhetene, inkludert metadata om godkjenningsflyter eller arbeidsflyter, samt virksomhetsspesifikke metadata ved behov  inneholder arkivenhetenes loggemetadata og løsningens endringslogg.
+     - Løsningen skal sikre at et datauttrekk for eksport:
+
+       - er komplett, dvs. inneholder alle arkivenheter og dokumenter som skal være med,
+       - inneholder alle obligatoriske og andre relevante metadata for arkivenhetene, inkludert metadata om godkjenningsflyter eller arbeidsflyter, samt virksomhetsspesifikke metadata ved behov
+       - inneholder arkivenhetenes loggemetadata og løsningens endringslogg.
      - O
      - 
    * - 8.13
-     - Datauttrekk for eksport skal skje på en slik måte at  innhold og struktur på dokumenter og metadata ikke medfører utilsiktet svekkelse av dokumentasjonens tilsiktede egenskaper, inkludert dens dokumentasjons- og informasjonsverdi,  koblingen mellom dokumenter og metadata opprettholdes, og at  koblinger opprettholdes mellom ulike komponenter i et dokument, mellom ulike dokumenter, og mellom ulike sammenstillinger av dokumenter, slik at logisk struktur kan gjenopprettes i mottakende løsning
+     - Datauttrekk for eksport skal skje på en slik måte at
+
+       - innhold og struktur på dokumenter og metadata ikke medfører utilsiktet svekkelse av dokumentasjonens tilsiktede egenskaper, inkludert dens dokumentasjons- og informasjonsverdi,
+       - koblingen mellom dokumenter og metadata opprettholdes, og at
+       - koblinger opprettholdes mellom ulike komponenter i et dokument, mellom ulike dokumenter, og mellom ulike sammenstillinger av dokumenter, slik at logisk struktur kan gjenopprettes i mottakende løsning
      - O
      - 
    * - 8.14
@@ -426,11 +490,30 @@ Kravliste for Noark 5
      - O
      - 
    * - 8.15
-     - Et datauttrekk som skal inngå i en avleveringspakke kalles et arkivuttrekk, og skal inneholde følgende filer:  addml.xml (dokumentasjon av innholdet i arkivuttrekket)  arkivstruktur.xml (metadata om dokumentene)  endringslogg.xml (logging av endrede metadata)  Dersom avleveringspakken inneholder arkivuttrekk med journalføringspliktig informasjon, skal den i tillegg inneholde følgende filer:  loependeJournal.xml  offentligJournal.xml  XML-skjemaene til alle XML-filer i avleveringspakken skal også være inkludert. Dokumentene skal ligge i en underkatalog kalt DOKUMENT. Denne katalogen kan struktureres i nye underkataloger etter fritt valg.
+     - Et datauttrekk som skal inngå i en avleveringspakke kalles et arkivuttrekk, og skal inneholde følgende filer:
+
+       - addml.xml (dokumentasjon av innholdet i arkivuttrekket)
+       - arkivstruktur.xml (metadata om dokumentene)
+       - endringslogg.xml (logging av endrede metadata)
+
+       Dersom avleveringspakken inneholder arkivuttrekk med journalføringspliktig informasjon, skal den i tillegg inneholde følgende filer:
+
+       - loependeJournal.xml
+       - offentligJournal.xml
+
+       XML-skjemaene til alle XML-filer i avleveringspakken skal også være inkludert. Dokumentene skal ligge i en underkatalog kalt DOKUMENT. Denne katalogen kan struktureres i nye underkataloger etter fritt valg.
      - O
      - 
    * - 8.16
-     - XML-filene i arkivuttrekket skal valideres mot medfølgende XML-skjema på følgende måte:  addml.xml valideres mot addml.xsd  arkivstruktur.xml valideres mot arkivstruktur.xsd og metadatakatalog.xsd  endringslogg.xml valideres mot endringslogg.xsd og metadatakatalog.xsd  loependeJournal.xml valideres mot loependeJournal.xsd og metadatakatalog.xsd  offentligJournal.xml valideres mot offentligJournal.xsd og metadatakatalog.xsd  For virksomhetsspesifikke metadata skal det medfølge egne XML-skjemaer.
+     - XML-filene i arkivuttrekket skal valideres mot medfølgende XML-skjema på følgende måte:
+
+       - addml.xml valideres mot addml.xsd
+       - arkivstruktur.xml valideres mot arkivstruktur.xsd og metadatakatalog.xsd
+       - endringslogg.xml valideres mot endringslogg.xsd og metadatakatalog.xsd
+       - loependeJournal.xml valideres mot loependeJournal.xsd og metadatakatalog.xsd
+       - offentligJournal.xml valideres mot offentligJournal.xsd og metadatakatalog.xsd
+
+       For virksomhetsspesifikke metadata skal det medfølge egne XML-skjemaer.
      - O
      - 
    * - 8.17
@@ -454,6 +537,20 @@ Kravliste for Noark 5
      - O
      - 
    * - 8.22
-     - For arkivuttrekk fra Noark 5-løsninger skal addml.xml inneholde (med navn i addml.xml i parentes):  Arkivskapernavn (recordCreator)  Navn på systemet/løsningen (systemName)  Navn på arkivet (Archive)  Start- og sluttdato for arkivuttrekket (archivalPeriod – startDate og archivalPeriod endDate)  Hvilken type periodisering som er utført i forrige periode og denne periode (periode – inngaaendeSkille og periode – utgaaendeSkille)  Opplysning om det finnes skjermet informasjon i uttrekket (inneholderSkjermetInformasjon)  Opplysning om uttrekket omfatter dokumenter som er kassert (omfatterDokumenterSomErKassert)  Opplysning om uttrekket inneholder dokumenter som skal kasseres på et senere tidspunkt (inneholderDokumenterSomSkalKasseres)  Opplysning om det finnes virksomhetsspesifikke metadata i arkivstruktur.xml (inneholderVirksomhetsspesifikkeMetadata)  Antall mapper i arkivstruktur.xml (numberOfOccurrences – mappe)  Antall registreringer i arkivstruktur.xml, loependeJournal.xml og offentligJournal.xml (numberOfOccurrences – registrering)  Antall dokumentfiler i uttrekket (antallDokumentfiler)  Sjekksummer for alle XML-filer og XML-skjemaer i arkivuttrekket, unnttatt addml.xml og addml.xsd (checksum)
+     - For arkivuttrekk fra Noark 5-løsninger skal addml.xml inneholde (med navn i addml.xml i parentes):
+
+       - Arkivskapernavn (recordCreator)
+       - Navn på systemet/løsningen (systemName)
+       - Navn på arkivet (Archive)
+       - Start- og sluttdato for arkivuttrekket (archivalPeriod – startDate og archivalPeriod endDate)
+       - Hvilken type periodisering som er utført i forrige periode og denne periode (periode – inngaaendeSkille og periode – utgaaendeSkille)
+       - Opplysning om det finnes skjermet informasjon i uttrekket (inneholderSkjermetInformasjon)
+       - Opplysning om uttrekket omfatter dokumenter som er kassert (omfatterDokumenterSomErKassert)
+       - Opplysning om uttrekket inneholder dokumenter som skal kasseres på et senere tidspunkt (inneholderDokumenterSomSkalKasseres)
+       - Opplysning om det finnes virksomhetsspesifikke metadata i arkivstruktur.xml (inneholderVirksomhetsspesifikkeMetadata)
+       - Antall mapper i arkivstruktur.xml (numberOfOccurrences – mappe)
+       - Antall registreringer i arkivstruktur.xml, loependeJournal.xml og offentligJournal.xml (numberOfOccurrences – registrering)
+       - Antall dokumentfiler i uttrekket (antallDokumentfiler)
+       - Sjekksummer for alle XML-filer og XML-skjemaer i arkivuttrekket, unnttatt addml.xml og addml.xsd (checksum)
      - O
      - 

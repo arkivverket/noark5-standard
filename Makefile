@@ -18,7 +18,7 @@ sphinx-clean:
 # Rule useful for comparing official XSD with content of spesification
 avledet/krav.tsv: kapitler/1*.rst scripts/krav-rst2csv
 	./scripts/krav-rst2csv tsv
-avledet/krav.rst: kapitler/1*.rst scripts/krav-rst2csv
+avledet/krav.rst: kapitler/1*.rst scripts/krav-rst2csv avledet/krav.tsv
 	./scripts/krav-rst2csv rst
 
 # Last ned filer til arkiv-mappen

@@ -6,6 +6,7 @@ __author__ = 'Petter Reinholdtsen'
 import glob
 import json
 import csv
+import sys
 
 import docutils.nodes
 import docutils.parsers.rst
@@ -36,17 +37,20 @@ class RstVisitor(docutils.nodes.NodeVisitor):
         col = 0
         while node.children:
             #print("C:", node.children)
-            value = node.children.pop(0).astext()
-            #print("Value:", value)
+            value = node.children.pop(0)
+            # print("Value:", value)
+            row_indent = 7 * " "
             value = str(value) \
                 .replace('\n', 'xxx') \
                 .replace('<bullet_list bullet="-">', '\n') \
+                .replace('</bullet_list><paragraph>', '\n' + row_indent) \
                 .replace('</bullet_list>', '\n') \
-                .replace('<list_item><paragraph>', '- ') \
+                .replace('<list_item><paragraph>', row_indent + '- ') \
                 .replace('</paragraph></list_item>', '\n') \
                 .replace('<entry>', '') \
                 .replace('</entry>', '') \
-                .replace('</paragraph><paragraph>', '\n\n') \
+                .replace('<entry/>', ' ') \
+                .replace('</paragraph><paragraph>', '\n\n' + row_indent) \
                 .replace('<paragraph>', '') \
                 .replace('</paragraph>', '\n') \
                 .replace('xxx', ' ')
@@ -77,15 +81,15 @@ class RstVisitor(docutils.nodes.NodeVisitor):
 def parse_rst(text: str) -> docutils.nodes.document:
     parser = docutils.parsers.rst.Parser()
     components = (docutils.parsers.rst.Parser,)
-    settings = docutils.frontend.OptionParser(components=components).get_default_values()
+    settings = docutils.frontend.get_default_settings(docutils.parsers.rst.Parser)
     document = docutils.utils.new_document('<rst-doc>', settings=settings)
     parser.parse(text, document)
     return document
 
 def main():
-    fmt = "tsv"
+    fmt = sys.argv[1]
     requirements = []
-    for filepath in sorted(glob.glob('kapitler/0*.rst')):
+    for filepath in sorted(glob.glob('kapitler/1*.rst')):
         #print("Processing %s" % filepath)
         with open(filepath, 'r', encoding='utf-8') as fh:
             content = fh.read()
@@ -112,7 +116,7 @@ def main():
                     row.append(v)
                 else:
                     row.append(f.replace("\n", " "))
-                    row.append(v)
+                    row.append("\n".join([line.lstrip() for line in v.split("\n")]))
             reqlist.append(row)
 
         with open('avledet/krav.tsv', 'w', encoding='utf-8') as f:
@@ -120,19 +124,23 @@ def main():
             writer.writerows(reqlist)
     elif "rst" == fmt:
         with open('avledet/krav.rst', 'w', encoding='utf-8') as f:
-            f.write("""
-.. list-table:: **Kravliste for Noark 5**
+            f.write("""Kravliste for Noark 5
+=====================
+
+Last ned som tabulatorseparert liste (kan limes inn i regneark): :download:`krav.tsv <krav.tsv>`.
+
+.. list-table:: Kravliste for Noark 5
    :header-rows: 1
 
 """)
             first = "*"
             for key in requirements[0].keys():
-                f.write(" " + first + " - " + key + "\n")
+                f.write("   " + first + " - " + key + "\n")
                 first = " "
             for r in sorted(requirements, key=nrsort):
                 first = "*"
                 for key in r.keys():
-                    f.write(" " + first + " - " + r[key] + "\n")
+                    f.write("   " + first + " - " + r[key] + "\n")
                     first = " "
     return 0
 
